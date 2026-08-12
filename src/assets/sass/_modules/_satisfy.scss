@@ -1,0 +1,89 @@
+@use '../mixin' as m;
+@use '../variables' as v;
+
+@include m.css_wrapper {
+    .satisfy{
+        text-align: center;
+        padding: 60px 0;
+        background: #fff;
+        &__ttl{
+            font-size: 20px;
+            line-height: calc(60 / 40);
+        }
+        &__lead{
+            font-size: 15px;
+            line-height: calc(45 / 30);
+            margin-top: 20px;
+            margin-bottom: 25px;
+        }
+        &__text{
+            font-size: 14px;
+            line-height: calc(54 / 28);
+            margin-top: 25px;
+        }
+        
+        @include m.pc{
+            padding: 150px 0 100px;
+
+            &__lead{
+                font-size: 17px;
+                line-height: calc(46 / 34);
+                margin-bottom: 40px;
+            }
+            &__text{
+                font-size: 14px;
+                line-height: calc(54 / 28);
+                margin-top: 40px;
+            }
+        }
+        &.has-animation {
+            .satisfy__ttl,
+            .satisfy__text,
+            .satisfy__lead {
+                @include m.animation_fade_before;
+            }
+            .satisfy__ttl {
+                transition-delay: 0.2s;
+            }
+            .satisfy__text {
+                transition-delay: 0.4s;
+            }
+            .satisfy__lead {
+                transition-delay: 0.6s;
+            }
+            &.active {
+                .satisfy__ttl,
+                .satisfy__text,
+                .satisfy__lead {
+                @include m.animation_fade_after;
+                }
+            }
+        }
+    }
+
+    .obi-parallax {
+        width: 100%;
+        height: 200px;
+        font-size: 0;
+        line-height: 1;
+        overflow: hidden;
+        @include m.pc {
+        margin: 0 auto;
+        width: calc(2535 / 2735) * 100%;
+        height: 250px;
+        }
+    }
+    .obi-parallax__img {
+        height: 100%;
+        position: relative;
+        overflow: hidden;
+        img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 130%;
+            object-fit: cover;
+        }
+    }
+}

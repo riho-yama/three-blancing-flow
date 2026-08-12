@@ -1,0 +1,28 @@
+// size
+$pcMaxWidth: 1300;
+
+// font size
+$basicFontSize: 12;
+
+// color
+$white: #fff;
+$black: #000;
+
+$main: #00AFCC;
+$beigeText: #7D7960;
+
+
+.pc{
+    display: none;
+}
+.sp{
+    display: block;
+}
+@media screen and (min-width: 769px) {
+    .pc{
+        display: block;
+    }
+    .sp{
+        display: none;
+    }
+}

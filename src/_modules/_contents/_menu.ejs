@@ -1,0 +1,97 @@
+<nav class="menu<% if(typeof className !== " undefiend" && typeof className==="string" ){%> <%- className %>
+    <%} %>">
+      <!-- <div class="menu__sticky-bg"></div> -->
+      <ul class="menu__list">
+        <li>
+          <a href="#lineup1" class="menu__list__link">
+            <p>プランプリップ</p><span></span>
+          </a>
+        </li>
+        <li>
+          <a href="#lineup2" class="menu__list__link">
+            <p>チーク</p><span></span>
+          </a>
+        </li>
+        <li>
+          <a href="#lineup3" class="menu__list__link">
+            <p>ルミナイザー</p><span></span>
+          </a>
+        </li>
+        <li>
+          <a href="#look" class="menu__list__link">
+            <p>ルック</p><span></span>
+          </a>
+        </li>
+        <li>
+          <a href="#advice" class="menu__list__link">
+            <p>メイクアップアドバイス</p><span></span>
+          </a>
+        </li>
+        <li>
+          <a href="#present" class="menu__list__link">
+            <p>ご購入特典</p><span></span>
+          </a>
+        </li>
+      </ul>
+      <div class="menu-sp-anchor sp">
+          <span class="menu-sp-hamburger"><img src="<%= IMAGE_PATH %>aw/hamburger.png" alt=""></span>
+          <span class="menu-sp-close"><img src="<%= IMAGE_PATH %>aw/close.png" alt=""></span>
+      </div>
+</nav>
+
+<div class="menu-sp-anchor-open">
+  <div class="menu-sp-anchor__inner">
+    <ul class="lineup-links">
+      <li class="lineup-link">
+        <a href="#lineup1">
+          <div class="lineup-links__img"><img src="<%= IMAGE_PATH %>aw/lineup_1.png" alt=""></div>
+          <p>プランプリップ</p>
+          <span class="lineup-link__arrow"><img src="<%= IMAGE_PATH %>aw/lineup-link-arrow.png" alt=""></span>
+        </a>
+      </li>
+      <li class="lineup-link">
+        <a href="#lineup2">
+          <div class="lineup-links__img"><img src="<%= IMAGE_PATH %>aw/lineup_2.png" alt=""></div>
+          <p>チーク</p>
+          <span class="lineup-link__arrow"><img src="<%= IMAGE_PATH %>aw/lineup-link-arrow.png" alt=""></span>
+        </a>
+      </li>
+      <li class="lineup-link">
+        <a href="#lineup3">
+          <div class="lineup-links__img"><img src="<%= IMAGE_PATH %>aw/lineup_3.png" alt=""></div>
+          <p>ルミナイザー</p>
+          <span class="lineup-link__arrow"><img src="<%= IMAGE_PATH %>aw/lineup-link-arrow.png" alt=""></span>
+        </a>
+      </li>
+    </ul>
+    <ul class="other-contents">
+      <li>
+        <a href="#look">
+          <div class="other-left">
+            <div class="other-contents__img"><img src="<%= IMAGE_PATH %>aw/sp_menu_1.jpg" alt=""></div>
+            <p>ルック</p>
+          </div>
+          <span class="lineup-link__arrow"><img src="<%= IMAGE_PATH %>aw/lineup-link-arrow.png" alt=""></span>
+        </a>
+      </li>
+      <li>
+        <a href="#advice">
+          <div class="other-left">
+            <div class="other-contents__img"><img src="<%= IMAGE_PATH %>aw/sp_menu_2.jpg" alt=""></div>
+            <p>メイクアップアドバイス</p>
+          </div>
+          <span class="lineup-link__arrow"><img src="<%= IMAGE_PATH %>aw/lineup-link-arrow.png" alt=""></span>
+        </a>
+      </li>
+      <li>
+        <a href="#present">
+          <div class="other-left">
+            <div class="other-contents__img"><img src="<%= IMAGE_PATH %>aw/sp_menu_3.jpg" alt=""></div>
+            <p>ご購入特典</p>
+          </div>
+          <span class="lineup-link__arrow"><img src="<%= IMAGE_PATH %>aw/lineup-link-arrow.png" alt=""></span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>

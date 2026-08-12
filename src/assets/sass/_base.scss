@@ -1,0 +1,21 @@
+@use './_mixin' as m;
+@use './variables' as v;
+
+@include m.css_wrapper {
+  font-size: 14px;
+  color: #221815;
+  line-height: 1.5;
+
+  // 先方のリセットCSSを上書き
+  @include m.pc {
+    a {
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+body.overflow-hidden {
+  overflow: hidden;
+}

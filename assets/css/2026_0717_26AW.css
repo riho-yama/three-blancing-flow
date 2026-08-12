@@ -1,0 +1,1145 @@
+@charset "UTF-8";
+.pc {
+  display: none;
+}
+
+.sp {
+  display: block;
+}
+
+@media screen and (min-width: 769px) {
+  .pc {
+    display: block;
+  }
+  .sp {
+    display: none;
+  }
+}
+@keyframes animation_fade_lineup {
+  0% {
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+/* resset.dev • v5.0.2 */
+/* # =================================================================
+   # Global selectors
+   # ================================================================= */
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW html {
+  box-sizing: border-box;
+  -webkit-text-size-adjust: 100%; /* Prevent adjustments of font size after orientation changes in iOS */
+  word-break: normal;
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+.three-26AW *,
+.three-26AW ::before,
+.three-26AW ::after {
+  background-repeat: no-repeat; /* Set `background-repeat: no-repeat` to all elements and pseudo elements */
+  box-sizing: inherit;
+}
+.three-26AW ::before,
+.three-26AW ::after {
+  text-decoration: inherit; /* Inherit text-decoration and vertical align to ::before and ::after pseudo elements */
+  vertical-align: inherit;
+}
+.three-26AW * {
+  padding: 0; /* Reset `padding` and `margin` of all elements */
+  margin: 0;
+}
+.three-26AW {
+  /* # =================================================================
+    # General elements
+    # ================================================================= */
+}
+.three-26AW hr {
+  overflow: visible; /* Show the overflow in Edge and IE */
+  height: 0; /* Add the correct box sizing in Firefox */
+  color: inherit; /* Correct border color in Firefox. */
+}
+.three-26AW details,
+.three-26AW main {
+  display: block; /* Render the `main` element consistently in IE. */
+}
+.three-26AW summary {
+  display: list-item; /* Add the correct display in all browsers */
+}
+.three-26AW [hidden] {
+  display: none; /* Add the correct display in IE */
+}
+.three-26AW abbr[title] {
+  border-bottom: none; /* Remove the bottom border in Chrome 57 */
+  /* Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari */
+  text-decoration: underline;
+  text-decoration: underline dotted;
+}
+.three-26AW a {
+  background-color: transparent; /* Remove the gray background on active links in IE 10 */
+}
+.three-26AW a:active,
+.three-26AW a:hover {
+  outline-width: 0; /* Remove the outline when hovering in all browsers */
+}
+.three-26AW code,
+.three-26AW kbd,
+.three-26AW pre,
+.three-26AW samp {
+  font-family: monospace, monospace; /* Specify the font family of code elements */
+}
+.three-26AW pre {
+  font-size: 1em; /* Correct the odd `em` font sizing in all browsers */
+}
+.three-26AW b,
+.three-26AW strong {
+  font-weight: bolder; /* Add the correct font weight in Chrome, Edge, and Safari */
+}
+.three-26AW {
+  /* https://gist.github.com/unruthless/413930 */
+}
+.three-26AW sub,
+.three-26AW sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.three-26AW sub {
+  bottom: -0.25em;
+}
+.three-26AW sup {
+  top: -0.5em;
+}
+.three-26AW table {
+  border-color: inherit; /* Correct border color in all Chrome, Edge, and Safari. */
+  text-indent: 0; /* Remove text indentation in Chrome, Edge, and Safari */
+}
+.three-26AW iframe {
+  border-style: none;
+}
+.three-26AW {
+  /* # =================================================================
+    # Forms
+    # ================================================================= */
+}
+.three-26AW input {
+  border-radius: 0;
+}
+.three-26AW [type=number]::-webkit-inner-spin-button,
+.three-26AW [type=number]::-webkit-outer-spin-button {
+  height: auto; /* Correct the cursor style of increment and decrement buttons in Chrome */
+}
+.three-26AW [type=search] {
+  -webkit-appearance: textfield; /* Correct the odd appearance in Chrome and Safari */
+  outline-offset: -2px; /* Correct the outline style in Safari */
+}
+.three-26AW [type=search]::-webkit-search-decoration {
+  -webkit-appearance: none; /* Remove the inner padding in Chrome and Safari on macOS */
+}
+.three-26AW textarea {
+  overflow: auto; /* Internet Explorer 11+ */
+  resize: vertical; /* Specify textarea resizability */
+}
+.three-26AW button,
+.three-26AW input,
+.three-26AW optgroup,
+.three-26AW select,
+.three-26AW textarea {
+  font: inherit; /* Specify font inheritance of form elements */
+}
+.three-26AW optgroup {
+  font-weight: bold; /* Restore the font weight unset by the previous rule */
+}
+.three-26AW button {
+  overflow: visible; /* Address `overflow` set to `hidden` in IE 8/9/10/11 */
+}
+.three-26AW button,
+.three-26AW select {
+  text-transform: none; /* Firefox 40+, Internet Explorer 11- */
+}
+.three-26AW {
+  /* Apply cursor pointer to button elements */
+}
+.three-26AW button,
+.three-26AW [type=button],
+.three-26AW [type=reset],
+.three-26AW [type=submit],
+.three-26AW [role=button] {
+  cursor: pointer;
+}
+.three-26AW {
+  /* Remove inner padding and border in Firefox 4+ */
+}
+.three-26AW button::-moz-focus-inner,
+.three-26AW [type=button]::-moz-focus-inner,
+.three-26AW [type=reset]::-moz-focus-inner,
+.three-26AW [type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+.three-26AW {
+  /* Replace focus style removed in the border reset above */
+}
+.three-26AW button:-moz-focusring,
+.three-26AW [type=button]::-moz-focus-inner,
+.three-26AW [type=reset]::-moz-focus-inner,
+.three-26AW [type=submit]::-moz-focus-inner {
+  outline: 1px dotted ButtonText;
+}
+.three-26AW button,
+.three-26AW html [type=button],
+.three-26AW [type=reset],
+.three-26AW [type=submit] {
+  -webkit-appearance: button; /* Correct the inability to style clickable types in iOS */
+}
+.three-26AW {
+  /* Remove the default button styling in all browsers */
+}
+.three-26AW button,
+.three-26AW input,
+.three-26AW select,
+.three-26AW textarea {
+  background-color: transparent;
+  border-style: none;
+}
+.three-26AW a:focus,
+.three-26AW button:focus,
+.three-26AW input:focus,
+.three-26AW select:focus,
+.three-26AW textarea:focus {
+  outline-width: 0;
+}
+.three-26AW {
+  /* Style select like a standard input */
+}
+.three-26AW select {
+  -moz-appearance: none; /* Firefox 36+ */
+  -webkit-appearance: none; /* Chrome 41+ */
+}
+.three-26AW select::-ms-expand {
+  display: none; /* Internet Explorer 11+ */
+}
+.three-26AW select::-ms-value {
+  color: currentColor; /* Internet Explorer 11+ */
+}
+.three-26AW legend {
+  border: 0; /* Correct `color` not being inherited in IE 8/9/10/11 */
+  color: inherit; /* Correct the color inheritance from `fieldset` elements in IE */
+  display: table; /* Correct the text wrapping in Edge and IE */
+  max-width: 100%; /* Correct the text wrapping in Edge and IE */
+  white-space: normal; /* Correct the text wrapping in Edge and IE */
+  max-width: 100%; /* Correct the text wrapping in Edge 18- and IE */
+}
+.three-26AW ::-webkit-file-upload-button {
+  /* Correct the inability to style clickable types in iOS and Safari */
+  -webkit-appearance: button;
+  color: inherit;
+  font: inherit; /* Change font properties to `inherit` in Chrome and Safari */
+}
+.three-26AW {
+  /* Replace pointer cursor in disabled elements */
+}
+.three-26AW [disabled] {
+  cursor: default;
+}
+.three-26AW {
+  /* # =================================================================
+    # Specify media element style
+    # ================================================================= */
+}
+.three-26AW img {
+  border-style: none; /* Remove border when inside `a` element in IE 8/9/10 */
+}
+.three-26AW {
+  /* Add the correct vertical alignment in Chrome, Firefox, and Opera */
+}
+.three-26AW progress {
+  vertical-align: baseline;
+}
+.three-26AW {
+  /* # =================================================================
+    # Accessibility
+    # ================================================================= */
+  /* Specify the progress cursor of updating elements */
+}
+.three-26AW [aria-busy=true] {
+  cursor: progress;
+}
+.three-26AW {
+  /* Specify the pointer cursor of trigger elements */
+}
+.three-26AW [aria-controls] {
+  cursor: pointer;
+}
+.three-26AW {
+  /* Specify the unstyled cursor of disabled, not-editable, or otherwise inoperable elements */
+}
+.three-26AW [aria-disabled=true] {
+  cursor: default;
+}
+.three-26AW ol, .three-26AW ul, .three-26AW li {
+  list-style-type: none;
+}
+.three-26AW a {
+  text-decoration: none;
+}
+.three-26AW a, .three-26AW abbr, .three-26AW acronym, .three-26AW address, .three-26AW applet, .three-26AW article, .three-26AW aside, .three-26AW audio, .three-26AW b, .three-26AW big, .three-26AW blockquote, .three-26AW body, .three-26AW canvas, .three-26AW caption, .three-26AW cite, .three-26AW code, .three-26AW dd, .three-26AW del, .three-26AW details, .three-26AW dfn, .three-26AW div, .three-26AW dl, .three-26AW dt, .three-26AW em, .three-26AW embed, .three-26AW fieldset, .three-26AW figcaption, .three-26AW figure, .three-26AW footer, .three-26AW form, .three-26AW h1, .three-26AW h2, .three-26AW h3, .three-26AW h4, .three-26AW h5, .three-26AW h6, .three-26AW header, .three-26AW hgroup, .three-26AW html, .three-26AW i, .three-26AW iframe, .three-26AW img, .three-26AW ins, .three-26AW kbd, .three-26AW label, .three-26AW legend, .three-26AW li, .three-26AW mark, .three-26AW menu, .three-26AW nav, .three-26AW object, .three-26AW ol, .three-26AW output, .three-26AW p, .three-26AW pre, .three-26AW q, .three-26AW ruby, .three-26AW s, .three-26AW samp, .three-26AW section, .three-26AW small, .three-26AW span, .three-26AW strike, .three-26AW strong, .three-26AW sub, .three-26AW summary, .three-26AW sup, .three-26AW table, .three-26AW tbody, .three-26AW td, .three-26AW tfoot, .three-26AW th, .three-26AW thead, .three-26AW time, .three-26AW tr, .three-26AW tt, .three-26AW ul, .three-26AW var, .three-26AW video {
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  box-sizing: border-box;
+  color: inherit;
+}
+.three-26AW img {
+  width: 100%;
+}
+.three-26AW svg {
+  overflow: hidden;
+}
+.three-26AW h1, .three-26AW h2, .three-26AW h3, .three-26AW h4, .three-26AW h5, .three-26AW h6 {
+  font-weight: normal;
+}
+.three-26AW button {
+  color: inherit;
+}
+.three-26AW *:focus {
+  outline: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+.three-26AW * {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW {
+  font-size: 14px;
+  color: #221815;
+  line-height: 1.5;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW a:hover {
+    opacity: 1;
+  }
+}
+
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW .mv {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  height: 100vh;
+  z-index: 10;
+}
+.three-26AW .mv__container {
+  position: relative;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .mv__container {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+.three-26AW .mv__img {
+  font-size: 0;
+  line-height: 1;
+  position: relative;
+  z-index: 5;
+  width: 50%;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .mv__img {
+    width: 100%;
+    height: 100vh;
+  }
+}
+.three-26AW .mv__img__item {
+  height: 100vh;
+}
+.three-26AW .mv__img__item img {
+  height: 100%;
+  object-fit: cover;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .mv__img__item {
+    height: auto;
+  }
+}
+.three-26AW .mv__contents {
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  z-index: 10;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .mv__contents {
+    height: auto;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    position: inherit;
+    top: unset;
+    left: unset;
+    transform: translate(0);
+  }
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .mv__contents-inner {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: fit-content;
+    width: 69.4952450622%;
+  }
+}
+.three-26AW .mv__ttl {
+  display: block;
+  width: 100%;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .mv__ttl {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85.7333333333%;
+  }
+}
+.three-26AW .mv__ttl__logo {
+  height: auto;
+  display: block;
+  line-height: 1;
+  font-size: 0;
+}
+.three-26AW .mv__ttl__sitename {
+  color: #00AFCC;
+  line-height: 1;
+  display: inline-block;
+  font-weight: 300;
+  white-space: nowrap;
+  margin-top: 5.2631578947%;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .mv__ttl__sitename {
+    font-size: 12.5px;
+    font-size: 3.3vw;
+  }
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .mv__ttl__sitename {
+    font-size: 12.5px;
+    font-size: 1vw;
+  }
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .mv__ttl__sitename {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 8%;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 768px) {
+  .three-26AW .mv__ttl__sitename {
+    font-size: 18.4px;
+    font-size: 4.9vw;
+  }
+}
+@media screen and (min-width: 769px) and (min-width: 769px) {
+  .three-26AW .mv__ttl__sitename {
+    font-size: 18.4px;
+    font-size: 1.4vw;
+  }
+}
+.three-26AW .mv__schedule {
+  margin-top: 8.7783467447%;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .mv__schedule {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    margin-top: 0;
+    margin-bottom: 10.6666666667%;
+    white-space: nowrap;
+    width: 100%;
+  }
+}
+.three-26AW .mv__schedule__item {
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  color: #fff;
+  text-align: center;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .mv__schedule__item {
+    color: #00AFCC;
+  }
+}
+.three-26AW .mv__schedule__item:not(:last-child) {
+  margin-bottom: 2.6666666667%;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .mv__schedule__item:not(:last-child) {
+    margin-bottom: 15px;
+  }
+}
+@media screen and (max-width: 768px) and (max-width: 768px) {
+  .three-26AW .mv__schedule__item--1 {
+    font-size: 14px;
+    font-size: 3.7vw;
+  }
+}
+@media screen and (max-width: 768px) and (min-width: 769px) {
+  .three-26AW .mv__schedule__item--1 {
+    font-size: 14px;
+    font-size: 1.1vw;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 768px) {
+  .three-26AW .mv__schedule__item--1 {
+    font-size: 16px;
+    font-size: 4.3vw;
+  }
+}
+@media screen and (min-width: 769px) and (min-width: 769px) {
+  .three-26AW .mv__schedule__item--1 {
+    font-size: 16px;
+    font-size: 1.2vw;
+  }
+}
+@media screen and (max-width: 768px) and (max-width: 768px) {
+  .three-26AW .mv__schedule__item--2 {
+    font-size: 12px;
+    font-size: 3.2vw;
+  }
+}
+@media screen and (max-width: 768px) and (min-width: 769px) {
+  .three-26AW .mv__schedule__item--2 {
+    font-size: 12px;
+    font-size: 0.9vw;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 768px) {
+  .three-26AW .mv__schedule__item--2 {
+    font-size: 12px;
+    font-size: 3.2vw;
+  }
+}
+@media screen and (min-width: 769px) and (min-width: 769px) {
+  .three-26AW .mv__schedule__item--2 {
+    font-size: 12px;
+    font-size: 0.9vw;
+  }
+}
+
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW .menu {
+  width: 100%;
+  position: fixed;
+  background: rgba(75, 75, 75, 0.7);
+  bottom: 0;
+  left: 0;
+  z-index: 99;
+  padding: 18px 0;
+}
+.three-26AW .menu--sticky {
+  opacity: 0;
+  translate: 0 5px;
+  transition: opacity 0.5s ease, translate 0.5s ease;
+  pointer-events: none;
+}
+.three-26AW .menu--sticky.active {
+  opacity: 1;
+  translate: 0 0px;
+  pointer-events: auto;
+}
+.three-26AW .menu__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  vertical-align: middle;
+  gap: 20px;
+}
+.three-26AW .menu__list > li {
+  border-right: solid 1px #fff;
+}
+.three-26AW .menu__list > li:hover span {
+  transform: translateY(2px);
+}
+.three-26AW .menu__list > li a {
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  padding-right: 20px;
+  font-size: 14px;
+}
+.three-26AW .menu__list > li a span {
+  transform: translateY(0px);
+  transition: all 0.3s ease;
+  display: block;
+  position: relative;
+  width: 9px;
+  height: 4.7px;
+}
+.three-26AW .menu__list > li a span::after, .three-26AW .menu__list > li a span::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 6.5px;
+  height: 1px;
+  background: #fff;
+}
+.three-26AW .menu__list > li a span::after {
+  left: 0.5px;
+  transform-origin: left top;
+  transform: rotate(45deg);
+}
+.three-26AW .menu__list > li a span::before {
+  right: 0.5px;
+  transform-origin: right top;
+  transform: rotate(-45deg);
+}
+
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW .three-26AW-contents {
+  margin-top: 100vh;
+  position: relative;
+  z-index: 100;
+  background: #fff;
+}
+.three-26AW .intro {
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  height: auto;
+  margin: 0 auto;
+  padding-bottom: 0;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro {
+    padding: 0;
+  }
+}
+.three-26AW .intro .intro__bg__img {
+  object-fit: cover;
+  object-position: top;
+  height: 100%;
+}
+.three-26AW .intro .intro__bg__box {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+.three-26AW .intro .intro__inner {
+  position: relative;
+  width: calc(100% - 38px);
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .intro .intro__inner {
+    padding-bottom: 0;
+    margin: 0 auto;
+  }
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro .intro__inner {
+    padding-left: 20px;
+    padding-right: 20px;
+    max-width: 1140px;
+    margin: auto;
+    max-width: 1267px;
+    padding-top: 100px;
+    padding-bottom: 0px;
+    width: calc(100% - 100px);
+  }
+}
+.three-26AW .intro .intro__inner .intro__ttl,
+.three-26AW .intro .intro__inner .intro__lead {
+  opacity: 0;
+  translate: 0 10px;
+  transition: opacity 1s ease, translate 1s ease;
+}
+.three-26AW .intro .intro__inner .intro__lead {
+  transition-delay: 0.5s;
+}
+.three-26AW .intro .intro__inner .intro__lead p:first-child {
+  padding-top: 0;
+}
+.three-26AW .intro .intro__inner .intro__lead__toggle p:first-child {
+  padding-top: 33px;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .intro .intro__inner .intro__lead__toggle p:first-child {
+    padding-top: 21px;
+  }
+}
+.three-26AW .intro.active .intro__inner .intro__ttl,
+.three-26AW .intro.active .intro__inner .intro__lead {
+  opacity: 1;
+  translate: 0 0px;
+  filter: blur(0px);
+}
+.three-26AW .intro__ttl {
+  position: relative;
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+  overflow: hidden;
+  letter-spacing: 0.06em;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .intro__ttl {
+    padding-bottom: 22px;
+    margin-bottom: 3px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
+.three-26AW .intro__ttl__main__text {
+  font-size: 18px;
+  line-height: 2;
+  letter-spacing: 0.06em;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__ttl__main__text {
+    font-size: 20px;
+  }
+}
+.three-26AW .intro__ttl__text {
+  font-size: 15px;
+  margin-top: 8px;
+  display: block;
+  letter-spacing: 0;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__ttl__text {
+    font-size: 15px;
+    letter-spacing: 0.06em;
+  }
+}
+.three-26AW .intro__ttl__text__small {
+  font-size: 15px;
+  margin-top: 10px;
+  display: block;
+  letter-spacing: 0.06em;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__ttl__text__small {
+    font-size: 18px;
+  }
+}
+.three-26AW .intro__lead {
+  padding-bottom: 110px;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__lead {
+    padding-bottom: 150px;
+  }
+}
+.three-26AW .intro__lead p {
+  font-size: 14px;
+  line-height: 2;
+  padding-top: 33px;
+  line-height: 2;
+  letter-spacing: 0.06em;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .intro__lead p {
+    font-size: 13px;
+    padding-top: 21px;
+    letter-spacing: 0;
+  }
+}
+.three-26AW .intro__lead .into-the-concept {
+  display: block;
+  position: relative;
+  margin-top: 40px;
+  padding-top: 40px;
+  font-size: 15px;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .intro__lead .into-the-concept {
+    font-size: 15px;
+  }
+}
+.three-26AW .intro__lead .into-the-concept::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 1px;
+  background: #231815;
+}
+.three-26AW .intro__lead .intro-last-text {
+  font-size: 12px;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .intro__lead .intro-last-text {
+    font-size: 12px;
+  }
+}
+.three-26AW .intro__lead__toggle {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.5s ease;
+}
+.three-26AW .intro__toggle {
+  position: absolute;
+  bottom: 60px;
+  left: 0;
+  right: 0;
+  margin: auto;
+  color: #000;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__toggle {
+    bottom: 100px;
+  }
+}
+.three-26AW .intro__toggle.is-open .intro__toggle__more {
+  opacity: 0;
+}
+.three-26AW .intro__toggle.is-open .intro__toggle__close {
+  opacity: 1;
+}
+.three-26AW .intro__toggle__more {
+  position: relative;
+  transition: opacity 0.5s ease;
+  opacity: 1;
+  color: #000;
+}
+.three-26AW .intro__toggle__more::before {
+  content: "+";
+  text-decoration: none;
+  color: #000;
+}
+.three-26AW .intro__toggle__more__text {
+  color: #000;
+  text-decoration: underline;
+}
+.three-26AW .intro__toggle__close {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  transition: opacity 0.5s ease;
+  opacity: 0;
+  color: #000;
+}
+.three-26AW .intro__toggle__close::before {
+  content: "−";
+  text-decoration: none;
+  color: #000;
+}
+.three-26AW .intro__toggle__close__text {
+  text-decoration: underline;
+}
+.three-26AW .intro__icon__container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 50px;
+  row-gap: 30px;
+  width: 100%;
+  max-width: 303.5px;
+  margin-right: auto;
+  margin-left: auto;
+  opacity: 0;
+  translate: 0 10px;
+  transition: opacity 1s ease, translate 1s ease;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__icon__container {
+    margin: 0 auto;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    max-width: 677px;
+    column-gap: 20px;
+  }
+}
+.three-26AW .intro__icon__container.is-animation {
+  opacity: 1;
+  translate: 0 0;
+}
+.three-26AW .intro__icon__item {
+  width: calc(50% - 25px);
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__icon__item {
+    width: 20%;
+    max-width: 155px;
+  }
+}
+.three-26AW .intro__icon {
+  width: 120px;
+  margin: 0 auto;
+  display: block;
+}
+.three-26AW .intro__icon__text {
+  font-size: 11px;
+  margin-top: 20px;
+  line-height: 1.5;
+  display: block;
+  white-space: nowrap;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__icon__text {
+    white-space: wrap;
+  }
+}
+.three-26AW .intro__icon__text__sub {
+  font-size: 9px;
+  margin-top: 4px;
+  display: block;
+  line-height: 1;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .intro__icon__text__sub {
+    margin-top: 3px;
+    font-size: 9px;
+  }
+}
+
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW .video {
+  width: 100%;
+  max-width: 100%;
+  margin: 50px 0;
+  position: relative;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .video {
+    margin: 100px auto;
+  }
+}
+.three-26AW .video.has-animation {
+  opacity: 0;
+  translate: 0 10px;
+  transition: opacity 1s ease, translate 1s ease;
+}
+.three-26AW .video.has-animation.active {
+  opacity: 1;
+  translate: 0 0px;
+}
+.three-26AW .video .video__cover {
+  transition: opacity 0.5s ease;
+  opacity: 1;
+  pointer-events: auto;
+}
+.three-26AW .video.play .video__cover {
+  opacity: 0;
+  pointer-events: none;
+}
+.three-26AW .video__cover {
+  z-index: 9;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.3);
+  pointer-events: auto;
+  cursor: pointer;
+}
+.three-26AW .video__cover__triangle {
+  z-index: 9;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  width: 50px;
+  height: 70px;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .video__cover__triangle {
+    width: 25px;
+    height: 35px;
+  }
+}
+.three-26AW .video__display {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW .lineup-line {
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  width: 100%;
+  position: relative;
+  text-align: left;
+  margin: 0 auto;
+}
+.three-26AW .lineup-line p {
+  background: #fff;
+  padding-right: 20px;
+  position: relative;
+  z-index: 10;
+  display: inline-block;
+}
+.three-26AW .lineup-line::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 100%;
+  height: 0.5px;
+  background: #D6D6D6;
+}
+.three-26AW .lineup-inner {
+  display: flex;
+  align-items: flex-start;
+}
+.three-26AW .lineup-anchor__wrapper {
+  width: 65px;
+  padding-bottom: 25px;
+  border-right: solid 0.5px #D6D6D6;
+}
+.three-26AW .lineup-anchor {
+  width: 35px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: fit-content;
+  position: sticky;
+  top: 0;
+  left: 0;
+}
+.three-26AW .lineup-anchor > li a {
+  display: block;
+  width: 100%;
+  padding-bottom: 15px;
+  border-bottom: solid 0.5px #D6D6D6;
+  text-align: center;
+  position: relative;
+}
+.three-26AW .lineup-anchor > li a span {
+  display: block;
+  line-height: 0;
+}
+.three-26AW .lineup-anchor > li a p {
+  white-space: nowrap;
+  font-size: 9px;
+  line-height: 1;
+  margin-top: 5px;
+}
+.three-26AW .lineup-anchor > li:last-of-type a {
+  border-bottom: none;
+  padding-bottom: 14px;
+}
+.three-26AW .lineup-anchor > li:last-of-type a p {
+  margin-top: 0;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.three-26AW .lineup_main {
+  padding: 0 20px;
+  width: 310px;
+}
+
+.three-26AW.windows .text-space-zero {
+  letter-spacing: -0.25em;
+}
+.three-26AW .link-btn {
+  display: block;
+  text-align: center;
+  position: relative;
+  background-color: rgb(74, 74, 74);
+  line-height: 1.4;
+  color: #fff;
+  letter-spacing: 0.07em;
+  font-size: 14px;
+  padding: 15px 3px;
+  border: 0.5px solid #fff;
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .link-btn {
+    max-width: 300px;
+    transition: opacity 0.3s ease;
+    opacity: 1;
+  }
+  .three-26AW .link-btn:hover {
+    opacity: 0.7;
+  }
+  .three-26AW .link-btn:hover .link-btn__icon {
+    right: 8px;
+  }
+}
+.three-26AW .link-btn__inner {
+  z-index: 10;
+  position: relative;
+  width: 100%;
+  display: block;
+}
+.three-26AW .link-btn__icon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  height: 8px;
+  translate: 0 -50%;
+}
+@media screen and (max-width: 768px) {
+  .three-26AW .link-btn__icon {
+    right: 14px;
+    height: 6px;
+  }
+}
+@media screen and (min-width: 769px) {
+  .three-26AW .link-btn__icon {
+    transition: right 0.5s ease;
+  }
+}
+.three-26AW .link-btn--transparent {
+  background-color: transparent;
+}

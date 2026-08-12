@@ -1,0 +1,125 @@
+@use '../mixin' as m;
+@use '../variables' as v;
+
+@include m.css_wrapper {
+
+  .present {
+    background: #F2F2F2;
+    color: #221815;
+
+    &.has-animation {
+      .present__ttl-wrap,
+      .present__box {
+        @include m.animation_fade_before;
+      }
+      .present__ttl-wrap {
+        transition-delay: 0.2s;
+      }
+      .present__box {
+        transition-delay: 0.4s;
+      }
+      &.active {
+        .present__ttl-wrap,
+        .present__box {
+          @include m.animation_fade_after;
+        }
+      }
+    }
+    .link-btn{
+        border: 0.5px solid #221815;
+        color: #221815;
+        svg{
+            path{
+                fill: #221815;
+            }
+        }
+    }
+  }
+  
+  .present__inner {
+    padding: 60px 20px;
+    @include m.pc {
+      @include m.pc_max_width;
+      max-width: 700px;
+      padding: 100px 0;
+    }
+  }
+
+  .present__ttl {
+    font-size: 20px;
+    letter-spacing: 0.10em;
+    text-align: center;
+    margin-bottom: 20px;
+    @include m.pc {
+      margin-bottom: 30px;
+    }
+  }
+  .present__subttl {
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-align: center;
+    margin-bottom: 12.5px;
+    @include m.pc{
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+}
+.present__finish {
+    color: #FF0000;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    line-height: 1;
+    text-align: center;
+    margin-bottom: 30px;
+    @include m.pc{
+        margin-bottom: 60px;
+    }
+  }
+
+  .present__lead {
+    font-size: 13px;
+    line-height: 1.8;
+    @include m.pc {
+      font-size: 12px;
+    }
+  }
+  .present__link{
+    font-size: 12px;
+    line-height: 1;
+    margin: 10px 0 30px;
+  }
+  .present__annotation{
+    font-size: 12px;
+    line-height: calc(36 / 24);
+    margin: 20px 0 30px;
+  }
+
+  
+
+  .present__box {
+      display: flex;
+      flex-direction: column-reverse;
+    @include m.pc {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    &__img {
+      line-height: 0;
+      position: relative;
+      margin-bottom: 30px;
+      
+      @include m.pc {
+        width: 300px;
+      }
+    }
+    &__text {
+      @include m.pc {
+        width: 350px;
+      }
+    }
+  }
+
+}

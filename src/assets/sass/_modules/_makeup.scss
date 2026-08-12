@@ -1,0 +1,225 @@
+@use '../mixin' as m;
+@use '../variables' as v;
+
+@include m.css_wrapper {
+    .makeup{
+        
+        text-align: center;
+        padding :60px 0;
+        background: url(/cms/img/usr/news/2026/07/2026-autumn-c/aw/sp-bg.jpg);
+        // background: url(../img/aw/sp-bg.jpg);
+        background-size: 100% 100%;
+        @include m.pc{
+            padding: 100px 0;
+            background: url(/cms/img/usr/news/2026/07/2026-autumn-c/aw/pc-bg.jpg);
+            // background: url(../img/aw/pc-bg.jpg);
+            background-size: cover;
+        }
+        &.has-animation {
+            .makeup__ttl,
+            .makeup__lead,
+            .makeup-swiper-area {
+                @include m.animation_fade_before;
+            }
+            .makeup__ttl {
+                transition-delay: 0.2s;
+            }
+            .makeup__lead {
+                transition-delay: 0.4s;
+            }
+            .makeup-swiper-area {
+                transition-delay: 0.6s;
+            }
+            &.active {
+                .makeup__ttl,
+                .makeup__lead,
+                .makeup-swiper-area {
+                @include m.animation_fade_after;
+                }
+            }
+        }
+        &__ttl{
+            font-size: 20px;
+            line-height: 1;
+            letter-spacing: .1em;
+        }
+        &__lead{
+            font-size: 15px;
+            line-height: calc(45 / 30);
+            letter-spacing: .1em;
+            margin-top: 20px;
+            @include m.pc{
+                font-size: 16px;
+                line-height: calc(48 / 32);
+            }
+        }
+         
+    }
+
+    .makeup-swiper-area{
+        position: relative;
+        margin-top: 30px;
+        @include m.pc{
+            margin-top: 50px;
+            max-width: calc(2100 / 2735) * 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+
+    .makeup-swiper__pagination{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        font-size: 15px;
+        letter-spacing: 0.01em;
+        margin-bottom: 15px;
+        @include m.pc{
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        &__slash{
+            line-height: 0;
+            img{
+                width: 30px;
+                height: auto;
+                @include m.pc{
+                    width: 42px;
+                }
+            }
+        }
+    }
+
+    .makeup-swiper{
+        width: 100%;
+        overflow: hidden;
+        padding-bottom: 1px;
+        .swiper-slide{
+            .makeup__img{
+                display: flex;
+                align-items: center;
+                justify-content: left;
+                flex-direction: column;
+                &-inner{
+                    display: block;
+                    margin: 0;
+                    transform: scale(0.7,0.7);
+                    transition: all .15s 0.1s ease;
+                    position: relative;
+                    line-height: 0;
+                    @include m.pc{
+                        transform: scale(0.6,0.6);
+                    }
+                    &::after{
+                        transition: all .15s 0.1s ease;
+                        content: "";
+                        position: absolute;
+                        width: 100%;
+                        height: 100%;
+                        top: 0;
+                        left: 0;
+                        background: #000;
+                        opacity: .5;
+                        z-index: 20;
+                    }
+                }
+                
+            }
+            .look-number{
+                position: absolute;
+                z-index: 25;
+                bottom: 10px;
+                left: 50%;
+                transform: translate(-50%);
+                font-size: 24px;
+                letter-spacing: 0.01em;
+                line-height: 1;
+                color: #fff;
+                opacity: 1;
+            }
+            .look-info{
+                opacity: 0;
+                transition: all .15s 0.1s ease;
+                &:hover{
+                    
+                }
+                .look-text{
+                    font-size: 14px;
+                    margin-top: 20px;
+                    font-feature-settings: "palt";
+                    margin-bottom: 20px;
+                }
+                .lookitem__use{
+                    margin-top: 20px;
+                    font-size: 12px;
+                    line-height: 1;
+                }
+                .lookup-items{
+                    > li{
+                        margin-top: 15px;
+                            line-height: 1;
+                        a{
+                            text-decoration: underline 0.5px;
+                            text-underline-offset: 1.5px;
+                            font-size: 12px;
+                            color: #231815;
+                            line-height: 1;
+                        }
+                    }
+                }
+                
+            }
+            &.swiper-slide-active{
+                .look-info{
+                    opacity: 1;
+                }
+                .makeup__img{
+                    &-inner{
+                        transform: scale(1,1);
+                        &::after{
+                            opacity: 0;
+                        }
+                        .look-number{
+                            opacity: 0;
+                        }
+                    }
+                }
+            }
+            
+        }
+    }
+
+    .makeup-swiper__nav{
+        position: absolute;
+        top: 45%;
+        translate: 0 -50%;
+        z-index: 10;
+        width: 12.5px;
+        line-height: 0;
+        cursor: pointer;
+        img{
+            width: 100%;
+            height: auto;
+        }
+        &.swiper-button-disabled{
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        &--prev{
+            left: 11%;
+        }
+        &--next{
+            right: 11%;
+        }
+        @include m.pc{
+            width: 25px;
+            &--prev{
+                left: calc(600 / 2100) * 100%;
+            }
+            &--next{
+                right: calc(600 / 2100) * 100%;
+            }
+        }
+    }
+}

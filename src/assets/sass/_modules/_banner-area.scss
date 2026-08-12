@@ -1,0 +1,18 @@
+@use '../mixin' as m;
+@use '../variables' as v;
+
+@include m.css_wrapper {
+  .banner-area {
+    padding: 60px 20px; 
+    width: 100%;
+    background: #fff;
+    @include m.pc{
+      padding: 150px 0 100px;
+      a{
+        display: block;
+        width: 600px;
+        margin: 0 auto;
+      }
+    }
+  }
+}
