@@ -1,0 +1,122 @@
+@use './mixin' as m;
+@use './variables' as v;
+
+@include m.css_wrapper {
+    .first-kit{
+        width: 100%;
+        background: #9F9797;
+        padding: 60px 20px;
+        color: #fff;
+        @include m.animation_fade_before;
+        .first-kit__ttl,.first-kit__lead,.first-kit__contents{
+            @include m.animation_fade_before;
+        }
+        .first-kit__ttl{
+            transition-delay: .2s
+        }
+        .first-kit__lead{
+            transition-delay: .4s
+        }
+        .first-kit__contents{
+            &--1{
+                transition-delay: .6s
+            }
+            &--2{
+                transition-delay: .8s
+            }
+        }
+        
+        &.active{
+            @include m.animation_fade_after;
+            .first-kit__ttl,.first-kit__lead,.first-kit__contents{
+                @include m.animation_fade_after;
+            }
+        }
+        &__ttl{
+            text-align: center;
+            font-size: 20px;
+            line-height: 1;
+        }
+        &__lead{
+            text-align: center;
+            font-size: 13px;
+            line-height: calc(39 / 26);
+            margin-top: 20px;
+            font-feature-settings: "palt";
+        }
+        &__line{
+            width: 100%;
+            height: 1px;
+            background-color: #fff;
+            margin-top: 30px;
+            display: block;
+        }
+        &__contents{
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            vertical-align: middle;
+            gap: 20px;
+            &--2{
+                margin-top: 50px;
+            }
+        }
+        &__img{
+            line-height: 0;
+        }
+        &__inner{
+            font-size: 12px;
+            line-height: calc(36 / 24);
+        }
+        &__name{
+            font-size: 15px;
+            line-height: calc(45 / 30);
+        }
+        &__price{
+            margin-top: 10px;
+        }
+        &__detail{
+            margin-top: 20px;
+        }
+        &__details{
+            margin-top: 7.5px;
+        }
+        @include m.pc{
+            padding: 100px 0px;
+            &__lead{
+                margin-top: 30px;
+            }
+            &__line{
+                width: m.pcf(1800);
+                max-width: 900px;
+                margin: 40px auto 0;                
+            }
+            &__contents{
+                width: m.pcf(1800);
+                max-width: 900px;
+                margin: 40px auto 0;
+                flex-direction: row-reverse;
+                gap: unset;
+                justify-content: space-between;
+                &--2{
+                    margin-top: 60px;
+                }
+            }
+            &__img{
+                width: m.pcf(700);
+                max-width: 350px;
+            }
+            &__inner{
+                width: m.pcf(1000);
+                max-width: 500px;
+            }
+        }
+    }
+    .first-kit__link-box{
+        margin-top: 20px;
+        a{
+            background: unset;
+        }
+    }
+}

@@ -1,0 +1,20 @@
+<div class="lineup-wrapper lineup-wrapper-top">
+    <%- include('./_lineup-anchor.ejs') %>
+    <div class="lineup-inner" id="lineup_1">
+        <div class="lineup_main">
+            <%- include('./_item1.ejs') %>
+            <%- include('./_item2.ejs') %>
+        </div>
+        <div class="lineup_mv-wrap">
+            <div class="lineup_mv pc">
+                <img class="front" src="<%= IMAGE_PATH %>lineup1-mv.jpg" alt="">
+                <img class="cover" src="<%= IMAGE_PATH %>lineup2-mv.jpg" alt="">
+            </div>
+            <div class="lineup_mv sp">
+                <img class="front" src="<%= IMAGE_PATH %>lineup1-mv-sp.jpg" alt="">
+                <img class="cover" src="<%= IMAGE_PATH %>lineup2-mv-sp.jpg" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+<%- include('./_lineup-oil1.ejs') %>

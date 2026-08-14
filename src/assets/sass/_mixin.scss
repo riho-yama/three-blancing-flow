@@ -1,4 +1,13 @@
+@use 'sass:math';
 @use './variables' as v;
+
+// 単位を取り除く（例: 16px → 16）
+@function strip-unit($value) {
+  @if type-of($value) == 'number' and not math.is-unitless($value) {
+    @return math.div($value, ($value * 0 + 1));
+  }
+  @return $value;
+}
 
 // アニメーション
 @mixin aniamtion_before {
@@ -13,7 +22,7 @@
 
 // css in project name
 @mixin css_wrapper {
-  .three-26AW {
+  .three-26blance-flow {
     &.windows {
       .text-space-zero {
         letter-spacing: -0.25em;
@@ -96,6 +105,12 @@
 @function pcc($value){
   @return calc($value / 2735) * 100%;
 }
+@function spf($value){
+  @return calc($value / 750 * 100vw);
+}
+@function pcf($value){
+  @return calc($value / 2735 * 100vw);
+}
 
 @mixin animation_fade_up_before {
   opacity: 0;
@@ -120,3 +135,24 @@
   filter: blur(0px);
 }
 
+// value / 375 * 100vw（SP用）
+@function vw($px, $base: 375px) {
+  $value: $px;
+  @if (math.unit($px) != "px") {
+    @warn 'vw()の引数にpx以外の値を指定しても計算できません';
+    @return $value;
+  }
+  $value: math.div(strip-unit($px), strip-unit($base)) * 100vw;
+  @return $value;
+}
+
+// value / 1367 * 100vw（PC用）
+@function vwl($px, $base: 1367px) {
+  $value: $px;
+  @if (math.unit($px) != "px") {
+    @warn 'vwl()の引数にpx以外の値を指定しても計算できません';
+    @return $value;
+  }
+  $value: math.div(strip-unit($px), strip-unit($base)) * 100vw;
+  @return $value;
+}

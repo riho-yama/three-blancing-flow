@@ -1,0 +1,121 @@
+@use './mixin' as m;
+@use './variables' as v;
+
+@include m.css_wrapper {
+    
+    .essential-oil{
+        @include m.animation_fade_before;
+        &.active{
+            @include m.animation_fade_after;
+        }
+        text-align: center;
+        padding: 50px 20px;
+        &__key{
+            font-size: 16px;
+            line-height: calc(48 / 32);
+        }
+        &__madein{
+            font-size: 12px;
+            line-height: calc(36 / 24);
+            margin-top: 20px;
+        }
+        &__name{
+            font-size: 15px;
+            line-height: calc(45 / 30);
+            margin-top: 7.5px;
+        }
+        &__explanation{
+            font-size: 12px;
+            line-height: calc(36 / 24);
+            margin-top: 15px;
+            font-feature-settings: "palt";
+        }
+        &__line{
+            width: 100%;
+            height: 1px;
+            margin-top: 20px;
+            display: block;
+        }
+        &__howto{
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            vertical-align: middle;
+            gap: 25px;
+            &-img{
+                width: 155px;
+                line-height: 0;
+                // imgがある場合は、後続のtextも155pxにする
+                & ~ .essential-oil__howto-text{
+                    width: 155px;
+                }
+            }
+            &-text{
+                width: 100%; // imgが無い場合
+                text-align: left;
+                font-size: 12px;
+                line-height: calc(36 / 24);
+                font-feature-settings: "palt";
+                span{
+                    display: block;
+                    margin-bottom: 10px;
+                }
+            }
+        }
+        @include m.pc{
+            display: flex;
+            align-items: center;
+            vertical-align: middle;
+            justify-content: center;
+            gap: 100px;
+            padding: 75px 0;
+            margin-top: 43px;
+            &__mv{
+                width: 300px;
+                line-height: 0;
+            }
+            &__contents{
+                width: 500px;
+                text-align: left;
+            }
+            &__key{
+                font-size: 18px;
+                line-height: calc(54 / 36);
+            }
+            &__howto{
+                gap: 20px;
+                &-img{
+                    width: 180px;
+                    line-height: 0;
+                    // imgがある場合は、後続のtextも155pxにする
+                    & ~ .essential-oil__howto-text{
+                        width: 300px;
+                    }
+                }
+            }            
+        }
+    }
+    .essential-oil_1{
+        background: rgba(231, 217, 205, 0.6);
+        .essential-oil__line{
+            background: #D9C9BA;
+        }
+    }
+    .essential-oil_2{
+        background: rgba(220, 230, 215, 0.6);
+        .essential-oil__line{
+            background: #C0D1B8;
+        }
+    }
+
+    .notes{
+        font-size: 10px;
+        line-height: calc(30 / 20);
+        margin: 20px 20px 0;
+        font-feature-settings: "palt";
+        @include m.pc{
+            text-align: center;
+        }
+    }
+}

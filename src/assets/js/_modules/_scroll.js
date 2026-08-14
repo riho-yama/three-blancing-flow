@@ -4,70 +4,46 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
 
 /**　メニュー */
-function initializeMenu() {
+function flowMenu() {
   ScrollTrigger.create({
-    trigger: document.querySelector(".mv"),
-    start: "bottom top",
-    endTrigger: document.querySelector(".banner-area"),
-    end: "top bottom",
+    trigger: document.querySelector(".lineup-wrapper-top"),
+    start: "top bottom",
+    endTrigger: document.querySelector(".essential-oil_2"),
+    end: "bottom center",
     toggleClass: {
-      targets: document.querySelector(".menu--sticky"),
+      targets: document.querySelector(".flow-menu__anchor"),
       className: "active",
     },
   });
 }
+function initializeMenu() {
+  const mm = gsap.matchMedia();
 
-/** ラインナップアンカーの表示切り替え(PCのみ) */
-function initializeLineupAnchor() {
-  if (window.innerWidth < 769) return;
-
-  ScrollTrigger.create({
-    trigger: document.querySelector(".lineup-wrapper"),
-    start: "top top",
-    end: "bottom center",
-    toggleClass: {
-      targets: document.querySelector(".lineup-anchor__wrapper"),
-      className: "show",
-    },
-  });
-}
-
-/** ラインナップアンカーのアクティブ切り替え(対応するidが画面インしている間だけactive) */
-function initializeLineupAnchorActive() {
-  const anchorItems = document.querySelectorAll(".lineup-anchor > li");
-  if (!anchorItems.length) return;
-
-  ["lineup1", "lineup2", "lineup3"].forEach((id, index) => {
-    const section = document.getElementById(id);
-    const anchorItem = anchorItems[index];
-    if (!section || !anchorItem) return;
-
+  // トリガー要素とstart（トリガー位置）を差し替えて生成するヘルパー
+  const createStickyMenuTrigger = (triggerSelector, start) => {
     ScrollTrigger.create({
-      trigger: section,
-      start: "top bottom",
-      end: "bottom top",
-      onToggle: (self) => {
-        if (!self.isActive) return;
-        anchorItems.forEach((item) => item.classList.remove("active"));
-        anchorItem.classList.add("active");
+      trigger: document.querySelector(triggerSelector),
+      start,
+      endTrigger: document.querySelector(".banner-area"),
+      end: "top bottom",
+      toggleClass: {
+        targets: document.querySelector(".menu--sticky"),
+        className: "active",
       },
     });
+  };
+
+  // PC（769px以上）
+  mm.add("(min-width: 769px)", () => {
+    createStickyMenuTrigger(".essential-oil_2", "top top");
+  });
+
+  // SP（768px以下）
+  mm.add("(max-width: 768px)", () => {
+    createStickyMenuTrigger(".mv", "bottom top");
   });
 }
 
-/** .mvをmakeupより下でopacity0にする(makeupより上に戻ったらopacity1) */
-function initializeMvHide() {
-  const mv = document.querySelector(".mv");
-  const makeup = document.querySelector(".makeup");
-  if (!mv || !makeup) return;
-
-  ScrollTrigger.create({
-    trigger: makeup,
-    start: "top bottom",
-    onEnter: () => mv.classList.add("hide"),
-    onLeaveBack: () => mv.classList.remove("hide"),
-  });
-}
 
 /** スマホ用メニューの開閉 */
 function initializeSpMenu() {
@@ -111,17 +87,19 @@ function createScrollTriggerAll(
 }
 
 export default () => {
+  flowMenu();
   initializeMenu();
-  initializeLineupAnchor();
-  initializeLineupAnchorActive();
-  initializeMvHide();
   initializeSpMenu();
+  createScrollTriggerAll(".lineup-wrapper");
   createScrollTriggerAll(".intro");
   createScrollTriggerAll(".item");
-  createScrollTriggerAll(".lip-original");
-  createScrollTriggerAll(".video");
-  createScrollTriggerAll(".makeup");
-  createScrollTriggerAll(".satisfy");
-  createScrollTriggerAll(".advice");
+  createScrollTriggerAll(".lineup_mv-wrap");
+  createScrollTriggerAll(".essential-oil");
+  createScrollTriggerAll(".series");
+  createScrollTriggerAll(".delivery-service");
+  createScrollTriggerAll(".step-container");
+  createScrollTriggerAll(".first-kit");
+  createScrollTriggerAll(".science");
+  createScrollTriggerAll(".science__character");
   createScrollTriggerAll(".present");
 };

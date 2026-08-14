@@ -37,8 +37,8 @@ const srcPath = {
 
 const destPath = {
   html: './dist',
-  sass: ENVType === 'production' ? './dist/cms/themes/base_20160616/css/individual/' : './dist/assets/css/',
-  js: ENVType === 'production' ? './dist/cms/themes/base_20160616/js/individual/' : './dist/assets/js/',
+  sass: ENVType === 'production' ? './dist/cms/themes/blancing-flow-2026/css/individual/' : './dist/assets/css/',
+  js: ENVType === 'production' ? './dist/cms/themes/blancing-flow-2026/js/individual/' : './dist/assets/js/',
   images: `./dist${IMAGE_PATH}`,
 }
 

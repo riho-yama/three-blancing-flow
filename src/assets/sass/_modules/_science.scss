@@ -1,0 +1,235 @@
+@use './mixin' as m;
+@use './variables' as v;
+
+@include m.css_wrapper {
+    .science{
+        padding: 60px 20px;
+        text-align: center;
+        .science__ttl,.science__lead,.science__garden-ttl,.science__garden-list{
+            @include m.animation_fade_before;
+        }
+        .science__lead{transition-delay: .2s}
+        .science__garden-ttl{transition-delay: .8s}
+        .science__garden-list{transition-delay: 1s}
+        &.active{
+            .science__ttl,.science__lead,.science__garden-ttl,.science__garden-list{
+            @include m.animation_fade_after;
+            }
+        }
+        &__ttl{
+            font-size: 20px;
+            line-height: 1;
+        }   
+        &__lead{
+            font-size: 13px;
+            line-height: calc(46 / 26);
+            margin-top: 20px;
+        }
+        &__parallax{
+            margin-top: 30px;
+            position: relative;
+            aspect-ratio: 440 / 137; // SP: 画像の元比率(4400×1370)に合わせた帯
+            overflow: hidden;
+            img{
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 130%; // パララックスで上下に動かす余白ぶん、枠より大きくする
+                object-fit: cover;
+            }
+        }
+        &__contents{
+            margin-top: 30px;
+        }
+        &__character{
+            &-ttl{
+                font-size: 15px;
+                line-height: calc(45 / 30);
+                @include m.animation_fade_before;
+            }
+            &-list{
+                margin-top: 20px;
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start; // stretchを解除。これが無いとliが最も高い項目に伸ばされ1:1が崩れる
+                >li{
+                    width: calc((100% - 20px) / 3);
+                    aspect-ratio: 1/1;
+                    line-height: 1;
+                    position: relative;
+                    svg{
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        circle{
+                            stroke-dasharray: 1000;
+                            stroke-dashoffset: 1000; // アニメ前は線を全部隠す（何も描かれていない状態）
+                        }
+                        .circle-2{
+                            animation-delay: .15s!important;
+                        }
+                        .circle-3{
+                            animation-delay: .3s!important;
+                        }
+                    }
+                    .science__character-inner{
+                        @include m.animation_fade_before;
+                        &-1{transition-delay: .05s!important;}
+                        &-2{transition-delay: .2s!important;}
+                        &-3{transition-delay: .35s!important;}
+                    }
+                }
+                @keyframes circle {
+                    to {
+                        stroke-dashoffset: 0;
+                    }
+                    from {
+                        stroke-dashoffset: 1000;
+                    }
+                }
+                .character-num{
+                    font-size: 20px;
+                    display: block;
+                    margin-top: 12.5px;
+                    line-height: 1;
+                }
+                .character-text{
+                    font-size: 12px;
+                    margin-top: 13.5px;
+                    line-height: calc(28 / 24);
+                }
+                .sub-text{
+                    font-size: 10px;
+                    margin-top: 5px;
+                    display: block;
+                }
+            }
+            &.active{
+                .science__character-ttl{
+                    @include m.animation_fade_after;
+                }
+                .science__character-list{
+                    >li{
+                        svg{
+                            circle{
+                                animation: circle 2s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+                            }
+                        }
+                    }
+                    .science__character-inner{
+                        @include m.animation_fade_after;
+                    }
+                }
+            }
+        }
+        &__line{
+            display: block;
+            width: 100%;
+            height: 1px;
+            background: #231815;
+            margin-top: 40px;
+        }
+        &__garden{
+            margin-top: 30px;
+            &-ttl{
+                font-size: 15px;
+                line-height: calc(45 / 30);
+
+            }
+            &-list{
+                display: flex;
+                align-items: center;
+                vertical-align: middle;
+                flex-direction: column;
+                
+                >li{
+                    margin-top: 20px;
+                    .science__garden-img{
+                        line-height: 0;
+                    }
+                    p{
+                        font-size: 13px;
+                        line-height: 1;
+                        margin-top: 10px;
+                    }
+                }
+            }
+        }
+        @include m.pc{
+            padding: 150px 0px;
+            &__lead{
+                margin-top: 30px;
+            }
+            &__parallax{
+                width: m.pcf(2200);
+                max-width: 1100px;
+                margin: 30px auto 0;
+                aspect-ratio: 11/2; // PCの帯比率だけ上書き（position/overflow/imgはベースに定義済み）
+            }
+            &__contents{
+                margin: 50px auto 0;
+                position: relative;
+                display: flex;
+                align-items: center;
+                vertical-align: middle;
+                justify-content: space-between;
+                width: m.pcf(2200);
+                max-width: 1100px;
+                
+            }
+            &__character{
+                width: m.pcf(1000);
+                max-width: 500px;
+                &-list{
+                    margin-top: 30px;
+                    >li{
+                        width: calc((100% - 30px) / 3);
+                    }
+                    .character-num{
+                        font-size: 25px;
+                        margin-top: 20px;
+                        line-height: calc(45 / 50);
+                    }
+                    .character-text{
+                        font-size: 15px;
+                        margin-top: 15px;
+                        line-height: calc(45 / 30);
+                    }
+                    .sub-text{
+                        font-size: 12px;
+                        margin-top: 10px;
+                    }
+                }
+            }
+            &__line{
+                width: 1px;
+                height: 210px;
+                margin-top: 0px;
+                position: absolute;
+                bottom: 0;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            &__garden{
+                width: m.pcf(1000);
+                max-width: 500px;
+                margin-top: 0px;
+                &-list{
+                    flex-direction: row;
+                    justify-content: space-between;
+                    margin-top: 30px;
+                    >li{
+                        margin-top: 0px;
+                        width: calc((100% - 15px) / 2);
+                        p{
+                            font-size: 11px;
+                        }
+                    }
+                }
+            }            
+        }
+    }
+}

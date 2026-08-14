@@ -1,0 +1,183 @@
+@use '../mixin' as m;
+@use '../variables' as *;
+
+@include m.css_wrapper {
+    .lineup-wrapper{
+        .lineup-ttl,.lineup-anchor,.lineup-anchor__inner,.lineup-anchor__triangle{
+            @include m.animation_fade_before;
+        }
+        &.active{
+            .lineup-ttl,.lineup-anchor,.lineup-anchor__inner{
+                @include m.animation_fade_after;
+            }
+            .lineup-anchor__triangle{
+                @include m.animation_fade_after;
+                svg{
+                    animation: updown 3s linear infinite;
+                }
+            }
+        }
+    }
+
+    .lineup-ttl{
+        font-size: 20px;
+        line-height: 1;
+        text-align: center;
+
+        
+    }
+    .lineup-anchor{
+        width: m.spf(670);
+        display: flex;
+        margin: 30px auto 0;
+        transition-delay: .2s;
+        >li{
+            width: 50%;
+            position: relative;
+        }
+        &__inner{
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translate(-50%,0);
+            width: calc(275 / 335) * 100%;
+            transition-delay: .4s;
+        }
+        &__img{
+            width: 100px;
+            line-height: 0;
+            margin:0 auto;
+        }
+        &__line{
+            margin: 10px auto 0;
+            height: 1px;
+            display: block;
+            width: 100%;
+        }
+        &__name{
+            font-size: m.vw(17px);
+            white-space: nowrap;
+            line-height: 1;
+            letter-spacing: .06em;
+            margin-top: 15px;
+        }
+        &__text{
+            font-size: m.vw(13px);
+            line-height: calc(39 / 26);
+            letter-spacing: .06em;
+            margin-top: 10px;
+        }
+        &__point{
+            >li{
+                display: flex;
+                align-items: center;
+                vertical-align: middle;
+                justify-content: left;
+                gap: 5px;
+                margin-top: 10px;
+                &:first-of-type{
+                    margin-top: 15px;
+                }
+                span{
+                    line-height: 0;
+                    width: 9px;
+                }
+                p{
+                    font-size: m.vw(12px);
+                    line-height: 1;
+                    letter-spacing: .06em;
+                }
+            }
+        }
+        &__triangle{
+            display: block;
+            width: 34px;
+            margin: 15px auto 0;
+            transition-delay: .6s!important;
+            svg{
+                width: 100%;
+            }
+        }
+        @include m.pc{
+            width: m.pcf(2435);
+            max-width: 1217.5px;
+            margin: 30px auto 0;
+            &__inner{
+                display: flex;
+                align-items: center;
+                vertical-align: middle;
+                justify-content: left;
+                top: 50%;
+                left: 50px;
+                transform: translate(0,-50%);
+                width: calc(1017 / 1217) * 100%;
+            }
+            &__img{
+                width: 120px;
+                margin: 0 50px 0 0;
+            }
+            &__line{
+                margin: 0 50px 0 0;
+                width: 1px;
+                height: 120px;
+            }
+            &__info{
+                width: 288.5px;
+            }
+            
+            &__name{
+                font-size: 20px;
+                margin-top: 0px;
+            }
+            &__text{
+                font-size: 14px;
+                line-height: calc(42 / 28);
+            }
+            &__point{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                >li{
+                    width: 139px;
+                    margin-top: 12.5px;
+                    &:first-of-type{
+                        margin-top: 12.5px;
+                    }
+                    p{
+                        font-size: 13px;
+                        white-space: nowrap;
+                    }
+                }
+            }
+            &__triangle{
+                position: absolute;
+                bottom: -60px;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 43px;
+                margin: 0;
+            }            
+        }
+    }   
+}
+
+@keyframes updown {
+    0%,40%{
+        translate: 0 0;
+        opacity: 1;
+    }
+    60%{
+        translate: 0 10px;
+        opacity: 0;
+    }
+    65%,70%{
+        translate: 0 -10px;
+        opacity: 0;
+    }
+    90%,100%{
+        translate: 0 0;
+        opacity: 1;
+    }
+
+    
+}

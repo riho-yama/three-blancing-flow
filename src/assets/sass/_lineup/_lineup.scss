@@ -1,0 +1,26 @@
+@use '../mixin' as m;
+@use '../variables' as v;
+
+@include m.css_wrapper {
+    .lineup-wrapper{
+        padding-top: 60px;
+        .lineup-ttl{
+            @include m.animation_fade_before;
+        }
+        @include m.pc{
+            padding-top: 100px;
+        }
+
+    }
+    
+    .lineup_mv-wrap{
+        opacity: 0;
+        transition: all .9s linear;
+        &.active{
+            opacity: 1;
+        }
+    }
+     
+
+    
+}

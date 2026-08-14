@@ -1,0 +1,102 @@
+@use './mixin' as m;
+@use './variables' as v;
+
+@include m.css_wrapper {
+    .delivery-service{
+        width: m.spf(670);
+        margin: 60px auto 0;
+        @include m.animation_fade_before;
+        &.active{
+            @include m.animation_fade_after;
+        }
+        &__img{
+            line-height: 0;
+            border-image-width: 100%;
+        }  
+        &__contents{
+            padding: 25px 17.5px 30px;
+            background: #F1F1F3;
+        } 
+        &__ttl{
+            text-align: center;
+            font-size: 15px;
+            line-height: calc(45 / 30);
+        }
+        &__lead{
+            font-size: 12px;
+            line-height: calc(36 / 24);
+            margin-top: 15px;
+        }
+        &__point{
+            margin-top: 20px;
+            >li{
+                display: flex;
+                align-items: center;
+                vertical-align: middle;
+                justify-content: left;
+                gap: 10px;
+                margin-top: 7.5px;
+                &:first-of-type{
+                    margin-top: 0;
+                }
+                span{
+                    display: block;
+                    width: 16px;
+                }
+            }
+        }
+        @include m.pc{
+            width: m.spf(2200);
+            max-width: 1100px;
+            margin: 100px auto 0;
+            display: flex;
+
+            &__img{
+                width: 50%;
+            }  
+            &__contents{
+                width: 50%;
+                padding: 0;
+                position: relative;
+            } 
+            &__inner{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+                text-align: left;
+                width: m.pcf(800);
+                max-width: 400px;
+            }
+
+            &__ttl{
+                font-size: 17px;
+                line-height: calc(51 / 34);
+                text-align: left;
+            }
+            &__point{
+                margin-top: 25px;
+                >li{
+                    margin-top: 12.5px;
+                    &:first-of-type{
+                        margin-top: 0;
+                    }
+                }
+            }
+        }
+    }
+    .service__link-box{
+        margin-top: 25px;
+        width: 100%;
+        a{
+            max-width: 400px;
+            width: 100%;
+            background-color: unset!important;
+            color: rgb(74, 74, 74);
+            border: 0.5px solid rgb(74, 74, 74);
+            .link-btn__inner{
+                svg{path{fill:rgb(74, 74, 74);}}
+            }
+        }
+    }
+}
