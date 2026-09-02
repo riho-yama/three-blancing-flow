@@ -11,11 +11,42 @@ function flowMenu() {
     endTrigger: document.querySelector(".essential-oil_2"),
     end: "bottom center",
     toggleClass: {
-      targets: document.querySelector(".flow-menu__anchor"),
+      targets: document.querySelector(".flow-menu"),
       className: "active",
     },
   });
 }
+/** flow-menuのliに、表示中のitemに応じてactiveを付与（PCのみ） */
+function flowMenuActiveItem() {
+  const mm = gsap.matchMedia();
+
+  
+    // item1・item2が画面上にある間 → .flow-menu1 に active
+    ScrollTrigger.create({
+      trigger: document.querySelector(".item-1"),
+      start: "top bottom",
+      endTrigger: document.querySelector(".item-2"),
+      end: "bottom top",
+      toggleClass: {
+        targets: document.querySelector(".flow-menu1"),
+        className: "active",
+      },
+    });
+
+    // item3・item4が画面上にある間 → .flow-menu2 に active
+    ScrollTrigger.create({
+      trigger: document.querySelector(".item-3"),
+      start: "top bottom",
+      endTrigger: document.querySelector(".item-4"),
+      end: "bottom top",
+      toggleClass: {
+        targets: document.querySelector(".flow-menu2"),
+        className: "active",
+      },
+    });
+  
+}
+
 function initializeMenu() {
   const mm = gsap.matchMedia();
 
@@ -88,12 +119,14 @@ function createScrollTriggerAll(
 
 export default () => {
   flowMenu();
+  flowMenuActiveItem();
   initializeMenu();
   initializeSpMenu();
   createScrollTriggerAll(".lineup-wrapper");
   createScrollTriggerAll(".intro");
   createScrollTriggerAll(".item");
   createScrollTriggerAll(".lineup_mv-wrap");
+  createScrollTriggerAll(".item__info__point");
   createScrollTriggerAll(".essential-oil");
   createScrollTriggerAll(".series");
   createScrollTriggerAll(".delivery-service");
@@ -101,5 +134,7 @@ export default () => {
   createScrollTriggerAll(".first-kit");
   createScrollTriggerAll(".science");
   createScrollTriggerAll(".science__character");
+  createScrollTriggerAll(".science__garden");
   createScrollTriggerAll(".present");
+  createScrollTriggerAll(".banner-area");
 };

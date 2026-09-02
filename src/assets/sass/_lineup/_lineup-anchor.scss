@@ -34,6 +34,12 @@
         >li{
             width: 50%;
             position: relative;
+            opacity: 1;
+            transition: all .3s ease;
+            cursor: pointer;
+            &:hover{
+                opacity: .6;
+            }
         }
         &__inner{
             position: absolute;
@@ -122,15 +128,17 @@
                 height: 120px;
             }
             &__info{
-                width: 288.5px;
+                width: m.pcf(577);
             }
             
             &__name{
-                font-size: 20px;
+                // font-size: 20px;
+                font-size: min(m.pcf(40),20px);
                 margin-top: 0px;
             }
             &__text{
-                font-size: 14px;
+                // font-size: 14px;
+                font-size: min(m.pcf(28),14px);
                 line-height: calc(42 / 28);
             }
             &__point{
@@ -144,7 +152,8 @@
                         margin-top: 12.5px;
                     }
                     p{
-                        font-size: 13px;
+                        // font-size: 13px;
+                        font-size: min(m.pcf(26),13px);
                         white-space: nowrap;
                     }
                 }

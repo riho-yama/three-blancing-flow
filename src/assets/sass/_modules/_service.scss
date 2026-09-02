@@ -35,7 +35,8 @@
                 vertical-align: middle;
                 justify-content: left;
                 gap: 10px;
-                margin-top: 7.5px;
+                font-size: 11px;
+                margin-top: 5px;
                 &:first-of-type{
                     margin-top: 0;
                 }
@@ -46,13 +47,18 @@
             }
         }
         @include m.pc{
-            width: m.spf(2200);
+            width: m.pcf(2200);
             max-width: 1100px;
             margin: 100px auto 0;
             display: flex;
 
             &__img{
                 width: 50%;
+                overflow: hidden;
+                img{
+                    object-fit: cover;
+                    height: 100%;
+                }
             }  
             &__contents{
                 width: 50%;
@@ -60,13 +66,14 @@
                 position: relative;
             } 
             &__inner{
-                position: absolute;
-                top: 50%;
-                left: 50%;
-                transform: translate(-50%,-50%);
-                text-align: left;
+                // position: absolute;
+                // top: 50%;
+                // left: 50%;
+                // transform: translate(-50%,-50%);
+                // text-align: left;
                 width: m.pcf(800);
-                max-width: 400px;
+                max-width: 500px;
+                margin: m.pcf(107) auto;
             }
 
             &__ttl{
@@ -75,13 +82,15 @@
                 text-align: left;
             }
             &__point{
-                margin-top: 25px;
+                margin-top: 20px;
                 >li{
-                    margin-top: 12.5px;
+                    font-size: 11px;
+                    margin-top: 10px;
                     &:first-of-type{
                         margin-top: 0;
                     }
                 }
+                
             }
         }
     }
@@ -94,6 +103,9 @@
             background-color: unset!important;
             color: rgb(74, 74, 74);
             border: 0.5px solid rgb(74, 74, 74);
+            @include m.sp{
+                font-size: 12px;
+            }
             .link-btn__inner{
                 svg{path{fill:rgb(74, 74, 74);}}
             }

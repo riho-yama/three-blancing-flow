@@ -7,24 +7,18 @@
     z-index: 50;
     @include pc{
       overflow: hidden;
-      height: 100vh;
+      // height: 100vh;
       position: relative;
     }
     .mv__ttl,.mv__lead,.mv__schedule,.mv__anchor{
-        opacity: 0;
-        translate: 0 10px;
-        transition: opacity 1s ease, translate 1s ease;
+        @include animation_fade_before;
       }
     &.active{
       .mv__ttl,.mv__lead,.mv__schedule,.mv__anchor{
-        opacity: 1;
-        translate: 0;
+        @include animation_fade_after;
       }
       .mv__img{
         opacity: 1;
-        .mv_cover{
-          opacity: 1;
-        }
       }
       
     }
@@ -34,16 +28,14 @@
     position: relative;
     padding: 0 20px;
     @include pc{
-      padding: 0;
+      padding: 70px 0;
+      margin: 0 auto;
       display: flex;
       flex-direction: row-reverse;
       justify-content: space-between;
-      width: pcf(2323);
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%,-50%);
+      width: pcf(2338);
 
+  
     }
   }
   .mv__img{
@@ -51,22 +43,59 @@
     position: relative;
     opacity: 0;
     transition: opacity 1s linear;
-    .mv_front{
-      position: relative;
-      z-index: 10;
-      
+    .mv__img-wrap{
+      overflow: hidden;
+      display: block;
+      .mv-img{
+        transform: scale(1,1);
+        transition: all .5s linear;
+      }
+      &:hover{
+        .mv-img{
+          transform: scale(1.05,1.05);
+        }
+      }
     }
-    .mv_cover{
-      position: absolute;
-      width: 100%;
-      top: 0;
-      left: 0;
-      z-index: 20;
-      opacity: 0;
-      transition: opacity 1s 2s linear;
+
+
+    @include sp{
+      margin-top: 40px;
     }
     @include pc{
       width: pcf(955);
+      // max-width: 477.5px;
+    }
+  }
+  .mv__item{
+    position: absolute;
+    width: 50%;
+    bottom: -42px;
+    display: flex;
+    align-items: flex-end;
+    vertical-align: bottom;
+    justify-content: right;
+    gap: 5px;
+    p{
+      font-size: 11px;
+      line-height: 1;
+      letter-spacing: 0.06em;
+      padding-bottom: 20px;
+      font-feature-settings: "palt";
+    }
+    &-img{
+      width: 70px;
+      line-height: 1;
+    }
+    &-1{left: 0;}
+    &-2{right: 0;}
+    @include pc{
+      bottom: -50px;
+      p{
+        font-size: 15px;
+      }
+      &-img{
+        width: 90px;
+      }      
     }
   }
   .mv_detail{
@@ -76,9 +105,11 @@
     }
   }
   .mv__inner{
-    margin-top: 25px;
+    margin-top: 67.5px;
     text-align: center;
-    
+    .mv__logo{
+      display: none;
+    }
     .mv__ttl{
       font-size: 20px;
       line-height: 1;
@@ -112,8 +143,15 @@
       left: 50%;
       transform: translate(-50%,-50%);
       width: 100%;
+      .mv__logo{
+        display: block;
+        width: 337px;
+        line-height: 0;
+        margin:  0 auto;
+      }
       .mv__ttl{
-        font-size: 27px;
+        font-size: 25px;
+        margin-top: 25px;
       }
       .mv__lead{
         font-size: 18px;
@@ -132,31 +170,45 @@
     }
   }
   .mv__anchor{
-    transition-delay: .4s;
-    
+    transition-delay: 0.6s!important;
     width: 260px;
     margin: 30px auto 0;
-    background: #9F9797;
+    cursor: pointer;
+    opacity: 1;
+    transition: all .3s ease;
+    &:hover{
+      opacity: .7;
+      p{
+        span{
+          transform: translateY(0);
+        }
+      }
+    }
     a{
       width: 100%;
       display: flex;
       align-items: center;
       vertical-align: middle;
+      position: relative;
     }
     p{
       display: block;
       width: 50%;
-      color: #fff;
       font-size: 13px;
+      position: absolute;
+      top: 50%;
+      right: 0;
+      transform: translateY(-50%);
       span{
         width: 8px;
         line-height: 0;
         display: block;
         margin: 10px auto 0;
+        transform: translateY(-3px);
+        transition: all .3s linear;
       }
     }
     &-img{
-      width: 50%;
       line-height: 0;
     }
     @include pc{

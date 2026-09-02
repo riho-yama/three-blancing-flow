@@ -19,10 +19,10 @@
         }
         .first-kit__contents{
             &--1{
-                transition-delay: .6s
+                transition-delay: .8s
             }
             &--2{
-                transition-delay: .8s
+                transition-delay: 1s
             }
         }
         
@@ -81,6 +81,9 @@
         }
         &__details{
             margin-top: 7.5px;
+            font-size: 11px;
+            letter-spacing: 0;
+            font-feature-settings: "palt";
         }
         @include m.pc{
             padding: 100px 0px;

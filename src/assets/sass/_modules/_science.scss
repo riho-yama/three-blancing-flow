@@ -5,14 +5,13 @@
     .science{
         padding: 60px 20px;
         text-align: center;
-        .science__ttl,.science__lead,.science__garden-ttl,.science__garden-list{
+        .science__ttl,.science__lead,.science__line{
             @include m.animation_fade_before;
         }
         .science__lead{transition-delay: .2s}
-        .science__garden-ttl{transition-delay: .8s}
-        .science__garden-list{transition-delay: 1s}
+        .science__line{transition-delay: 1s}
         &.active{
-            .science__ttl,.science__lead,.science__garden-ttl,.science__garden-list{
+            .science__ttl,.science__lead,.science__line{
             @include m.animation_fade_after;
             }
         }
@@ -68,18 +67,19 @@
                             stroke-dasharray: 1000;
                             stroke-dashoffset: 1000; // アニメ前は線を全部隠す（何も描かれていない状態）
                         }
-                        .circle-2{
-                            animation-delay: .15s!important;
-                        }
-                        .circle-3{
-                            animation-delay: .3s!important;
+                        .circle{
+                            // &-1{animation-delay: .5s!important;}
+                            &-2{animation-delay: .5s!important;}
+                            &-3{animation-delay: 1s!important;}
                         }
                     }
                     .science__character-inner{
-                        @include m.animation_fade_before;
-                        &-1{transition-delay: .05s!important;}
-                        &-2{transition-delay: .2s!important;}
-                        &-3{transition-delay: .35s!important;}
+                        transition: opacity .5s ease, translate .5s ease;
+                        opacity: 0;
+                        translate: 0 10px;
+                        // &-1{transition-delay: .5s!important;}
+                        &-2{transition-delay: .5s!important;}
+                        &-3{transition-delay: 1s!important;}
                     }
                 }
                 @keyframes circle {
@@ -98,7 +98,7 @@
                 }
                 .character-text{
                     font-size: 12px;
-                    margin-top: 13.5px;
+                    margin-top: m.pcf(27);
                     line-height: calc(28 / 24);
                 }
                 .sub-text{
@@ -115,7 +115,7 @@
                     >li{
                         svg{
                             circle{
-                                animation: circle 2s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+                                animation: circle 1.5s cubic-bezier(0.76, 0, 0.24, 1) forwards;
                             }
                         }
                     }
@@ -134,6 +134,14 @@
         }
         &__garden{
             margin-top: 30px;
+            .science__garden-ttl,.science__garden-list{
+                @include m.animation_fade_before;   
+            }
+            &.active{
+                .science__garden-ttl,.science__garden-list{
+                    @include m.animation_fade_after;
+                }
+            }
             &-ttl{
                 font-size: 15px;
                 line-height: calc(45 / 30);
@@ -144,6 +152,7 @@
                 align-items: center;
                 vertical-align: middle;
                 flex-direction: column;
+                transition-delay: .4s;
                 
                 >li{
                     margin-top: 20px;
@@ -151,7 +160,7 @@
                         line-height: 0;
                     }
                     p{
-                        font-size: 13px;
+                        font-size: 12px;
                         line-height: 1;
                         margin-top: 10px;
                     }
@@ -189,18 +198,18 @@
                         width: calc((100% - 30px) / 3);
                     }
                     .character-num{
-                        font-size: 25px;
-                        margin-top: 20px;
+                        font-size: min(m.pcf(50),25px);
+                        margin-top: m.pcf(40);
                         line-height: calc(45 / 50);
                     }
                     .character-text{
-                        font-size: 15px;
-                        margin-top: 15px;
+                        font-size: min(m.pcf(30),15px);
+                        margin-top: m.pcf(30);
                         line-height: calc(45 / 30);
                     }
                     .sub-text{
-                        font-size: 12px;
-                        margin-top: 10px;
+                        font-size: min(m.pcf(24),12px);
+                        margin-top: m.pcf(20);
                     }
                 }
             }

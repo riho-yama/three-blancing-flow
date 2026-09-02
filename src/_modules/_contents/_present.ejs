@@ -1,18 +1,21 @@
 <section id="present" class="present has-animation">
   <h2 class="present__ttl">ご購入特典</h2>
-  <div class="present__img">
-    <img src="<%= IMAGE_PATH %>gift.jpg" alt="">
-  </div>
-  
-  <p class="present__lead">
-      新スキンケア〈バランシング フロー〉の発売を記念して、<br class="pc">バランシングシリーズをご体験頂けるご購入特典や限定セットをご用意いたしました。<br class="pc">新しくなったTHREEの精油スキンケアを、ぜひこの機会にお楽しみください。
-  </p>
-  <div class="present__link">
-    <%- include('./_link-btn.ejs', {
-      link: 'URL',
-      text: '詳細はこちらから',
-      className: 'link-btn--transparent',
-      targetBlank: true,
-    }) %>
+  <div class="present__inner">
+    <div class="present__img">
+      <img src="<%= IMAGE_PATH %>gift.jpg" alt="">
+    </div>
+    <div class="present__info">
+      <p class="present__lead">
+          新スキンケア〈バランシング フロー〉の発売を記念して、バランシングシリーズをご体験頂けるご購入特典や限定セットをご用意いたしました。<br>新しくなったTHREEの精油スキンケアを、ぜひこの機会にお楽しみください。
+      </p>
+      <div class="present__link">
+        <%- include('./_link-btn.ejs', {
+          link: 'https://www.threecosmetics.com/brand/news/present-balancing-flow',
+          text: '詳細はこちらから',
+          className: 'link-btn--transparent',
+          targetBlank: true,
+        }) %>
+      </div>
+    </div>
   </div>
 </section>

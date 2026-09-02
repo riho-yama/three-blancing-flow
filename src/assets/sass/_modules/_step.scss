@@ -38,9 +38,13 @@
         line-height: 1;
         letter-spacing: 0.1em;
         text-align: center;
+        @include m.pc{
+            margin-top: 150px;
+            line-height: calc(60 / 40);
+        }
     }
     .step__scroll{
-        margin: 10px 0 40px;
+        margin: 10px 0 20px;
         font-size: 12px;
         transition-delay: .2s;
         text-align: center;

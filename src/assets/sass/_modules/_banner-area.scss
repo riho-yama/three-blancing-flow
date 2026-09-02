@@ -5,11 +5,17 @@
   .banner-area {
     padding: 60px 20px; 
     width: 100%;
+    @include m.animation_fade_before;
+    &.active{
+      @include m.animation_fade_after;
+    }
     a{
       opacity: 1;
       transition: all .3s ease;
       cursor: pointer;
       overflow: hidden;
+      display: block;
+
       img{
         transition: all .5s ease;
         transform: scale(1,1);
@@ -27,7 +33,6 @@
     @include m.pc{
       padding: 100px 0;
       a{
-        display: block;
         width: 600px;
         margin: 0 auto;
       }

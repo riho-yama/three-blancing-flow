@@ -1,16 +1,29 @@
 <div class="mv has-animation">
     <div class="mv__container">
         <div class="mv__img">
-            <img class="mv_front" src="<%= IMAGE_PATH %>mv_1.jpg" alt="">
-            <img class="mv_cover" src="<%= IMAGE_PATH %>mv_2.jpg" alt="">
+            <a class="mv__img-wrap" href="#lineup">
+            <img class="sp mv-img" src="<%= IMAGE_PATH %>mv_1.jpg" alt="">
+            <img class="pc mv-img" src="<%= IMAGE_PATH %>mv_2.jpg" alt="">
+            </a>
+            <div class="mv__item mv__item-1">
+                <p>INTENSIVE</p>
+                <div class="mv__item-img"><img src="<%= IMAGE_PATH %>mv-item1.png" alt=""></div>
+            </div>
+            <div class="mv__item mv__item-2">
+                <p>CONDITIONING</p>
+                <div class="mv__item-img"><img src="<%= IMAGE_PATH %>mv-item2.png" alt=""></div>
+            </div>
         </div>
         <div class="mv_detail">
             <div class="mv__inner">
-                <h1 class="mv__ttl">
-                    BALANCING FLOW
+                <h1 class="mv__logo">
+                    <img src="<%= IMAGE_PATH %>logo.png" alt="THREE">
                 </h1>
+                <h2 class="mv__ttl">
+                    BALANCING FLOW
+                </h2>
                 <p class="mv__lead">
-                    香りが肌へ届く｡<br>
+                    香りからはじまる実感。<br>
                     精油科学でハリとうるおいを巡らせる<br>
                     「バランシング フロー」誕生｡
                 </p>
@@ -25,11 +38,11 @@
                 </div>
                 <div class="mv__anchor">
                     <a href="#present">
-                    <p>
-                        ご購入特典
-                        <span><img src="<%= IMAGE_PATH %>mv_arrow.png" alt=""></span>
-                    </p>
-                    <div class="mv__anchor-img"><img src="<%= IMAGE_PATH %>mv_anchor.jpg" alt=""></div>
+                        <div class="mv__anchor-img"><img src="<%= IMAGE_PATH %>mv_anchor.png" alt=""></div>
+                        <p>
+                            ご購入特典
+                            <span><img src="<%= IMAGE_PATH %>mv_arrow.png" alt=""></span>
+                        </p>
                     </a>
                 </div>
             </div>

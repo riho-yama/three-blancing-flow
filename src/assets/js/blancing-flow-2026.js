@@ -7,6 +7,8 @@ import originalVideo from "./_modules/_originalVideo";
 import obiParallax from "./_modules/_obiParallax";
 import introParallax from "./_modules/_introParallax";
 import scienceParallax from "./_modules/_scienceParallax";
+import essentialOilParallax from "./_modules/_essentialOilParallax";
+import lineupMvParallax from "./_modules/_lineupMvParallax";
 import anchorLink from "./_modules/_anchorLink";
 
 window.addEventListener("load", () => {
@@ -19,6 +21,8 @@ window.addEventListener("load", () => {
   obiParallax();
   introParallax();
   scienceParallax();
+  essentialOilParallax();
+  lineupMvParallax();
   anchorLink();
 
   initSeriesOverlay();

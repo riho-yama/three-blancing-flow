@@ -8,7 +8,18 @@
             width: m.spf(670);
             margin: 20px auto 0;
             position: relative;
+            
+
+            @include m.animation_fade_before;
+            &.active{
+                @include m.animation_fade_after;
+                .item__info__point-list{
+                    @include m.animation_fade_after;
+                    transition-delay: .5s;
+                }
+            }
             &-list {
+                @include m.animation_fade_before;
                 position: absolute;
                 top: 50%;
                 left: 50%;
@@ -88,27 +99,47 @@
                             line-height: 1;
                         }
                     }
+                    
+                }
+                .point-last{
+                    .info-circle-g{
+                    display: none;
+                    }
                 }
             }
             @include m.pc{
-                width: 210px;
+                width: m.pcf(420);
+                max-width: 250px;
                 margin: 0;
                 position: absolute;
                 top: 0;
                 right: 0;
                 &-list {
+                    top: 0;
                     left: 0;
                     width: 100%;
-                    padding: 0 15px;
-                    transform: translate(0, -50%);
+                    padding: 20px m.pcf(38) 0;
+                    transform: translate(0,0);
+                    
                     >li {
-                        gap: 9px;
+                        gap: 13.9px;
                         margin-top: 15px;
                         &:first-of-type {
                             margin-top: 0;
                         }
-                        .point-last{
-                            margin: 0 0 0 auto;
+                        p{
+                            font-size: min(m.pcf(24),12px);
+                            white-space: unset;   
+                            font-feature-settings: "palt";
+                            span{
+                                font-size: min(m.pcf(20),10px);
+                            }
+                        }
+                    }
+                    .point-last{
+                         .info-circle-g{
+                            display: block;
+                            opacity: 0;
                         }
                     }
                 }
@@ -124,8 +155,8 @@
         z-index: 50;
         .item-performance{
             position: relative;
-            width: 95px;
-            height: 68.5px;
+            width: m.spf(200);
+            height: m.spf(140);
             &__inner{
                 border: solid 2px #E7D9CD;
                 width: 100%;
@@ -141,6 +172,7 @@
                 font-size: 10px;
                 text-align: center;
                 line-height: calc(28 / 20);
+                font-feature-settings: "palt";
                 .value{
                 font-size: 12px;
                 }
@@ -169,18 +201,19 @@
                 max-width: 131px;
                 max-height: 76px;
                 &__text{
-                    font-size: 11px;
+                    font-size: min(m.pcf(22),11px);
                     
                     .value{
-                        font-size: 16px;
+                        font-size: min(m.pcf(32),16px);
                     }
                     .kome{
-                        font-size: 6px;
+                        font-size: min(m.pcf(12),6px);
                         padding-top: 6px;
                     }
                 }
                 .compared{
-                    font-size: 10px;
+                    // font-size: 10px;
+                    font-size: min(m.pcf(20),10px);
                 }
             }
         }
@@ -188,6 +221,14 @@
     
 
     .item-1,.item-2{
+        .item__info__point{
+            height: m.spf(258);
+            background-image: linear-gradient(0deg, transparent, #e7d9cd 50%, #e7d9cd80);
+            @include m.pc{
+                height: m.pcf(386);
+                max-height: 200px;
+            }
+        }
         .item-performance__wrap{
             .item-performance{
                 &__inner{
@@ -196,7 +237,17 @@
             }
         }
     }    
+
     .item-3,.item-4{
+        .item__info__point{
+            height: m.spf(308);
+            background-image: linear-gradient(0deg, transparent, #dce6d7 50%, #dce6d780);
+            @include m.pc{
+                height: m.pcf(476);
+                max-height: 300px;
+
+            }
+        }
         .item-performance__wrap{
             .item-performance{
                 &__inner{
@@ -206,3 +257,4 @@
         }
     }    
 }
+

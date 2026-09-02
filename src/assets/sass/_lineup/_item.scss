@@ -4,7 +4,7 @@
 @include m.css_wrapper {
   .item {
     &-1,&-3{
-      margin-top:50px;
+      margin-top:60px;
     }
     &-2,&-4{
       margin-top:60px;
@@ -23,8 +23,6 @@
     &.has-animation {
       .item-mv,
       .item-performance,
-      .item__info__point,
-      .item__info__point-list,
       .item__thumb,
       .item__info__catch,
       .item__info__lead,
@@ -33,7 +31,7 @@
       .item__info__price,
       .item__info__include,
       .item__link-box{
-        @include m.aniamtion_before;
+        @include m.animation_fade_before;
       }
 
       .item-performance-1{
@@ -51,32 +49,18 @@
       .item__info__name,
       .item__info__include,
       .item__info__price{
-        transition-delay: 0.6s;
+        transition-delay: 0.8s;
       }
       .item__link-box {
-        transition-delay: 0.8s;
+        transition-delay: 1s;
       }
       .item__info__lead {
         transition-delay: 1.2s;
-      }
-      .item__info__point{
-        transition-delay: 0.3s;
-        @include m.pc{
-          transition-delay: 0.7s;
-        }
-      }
-      .item__info__point-list{
-        transition-delay: 0.5s;
-        @include m.pc{
-          transition-delay: 0.9s;
-        }
       }
 
       &.active {
         .item-performance,
         .item__thumb,
-        .item__info__point,
-        .item__info__point-list,
         .item__info__catch,
         .item__info__lead,
         .item__info__label-box,
@@ -84,7 +68,7 @@
         .item__info__price,
         .item__info__include,
         .item__link-box{
-          @include m.aniamtion_after;
+          @include m.animation_fade_after;
         }
       }
     }
@@ -105,15 +89,27 @@
       .lineup_mv{
         line-height: 0;
         position: relative;
+        overflow: hidden;
+        &.pc{
+          aspect-ratio: 11 / 16; // lineup1-mv.jpg等(2200×3200)の比率
+        }
+        &.sp{
+          aspect-ratio: 15 / 13; // lineup1-mv-sp.jpg等(750×650)の比率
+        }
+        .front,
+        .cover{
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 130%; // パララックスで上下に動かす余白ぶん、枠より大きくする
+          object-fit: cover;
+        }
         .front{
-          position: relative;
           z-index: 5;
         }
         .cover{
-          position: absolute;
           opacity: 0;
-          left: 0;
-          width: 100%;
           z-index: 10;
           animation: animation_fade_lineup 10s linear infinite;
         }
@@ -167,7 +163,7 @@
       justify-content: center;
       gap: 5px;
     }
-    &__info__kind{
+    &__kind{
       font-size: 12px;
       line-height: calc(36 / 24);
     }
@@ -175,7 +171,7 @@
       display: inline-block;
       font-size: 11px;
       line-height: 1;
-      border: 0.5px solid #221815;
+      border: 1px solid #221815;
       padding: 5px 10px;
       letter-spacing: 0.06em;
     }
@@ -186,7 +182,7 @@
     }
     &__price {
       font-size: 12px;
-      margin-top: 20px;
+      margin-top: 15px;
       line-height: calc(36 / 24);
     }
     &__include {
@@ -206,13 +202,26 @@
     }    
     @include m.pc{
         &__catch {
-            margin-bottom: 30px;
+          font-size: 18px;
+          margin-top: 25px;
+          font-feature-settings: "palt";
+          text-wrap-style: balance;
+        }
+        &__label-box {
+          font-size: 12px;
+          margin-top: 25px;
+        }
+        &__name{
+          margin-top: 7.5px;
+        }
+        
+        &__price{
+          margin-top: 10px;
         }
         &__lead {
-        
-        text-align: center;
-        width: 100%;
-        font-feature-settings: "palt";
+          text-align: center;
+          width: 100%;
+          font-feature-settings: "palt";
         }            
     }
   }

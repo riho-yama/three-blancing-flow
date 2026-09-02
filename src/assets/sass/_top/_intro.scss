@@ -11,7 +11,7 @@
   &.active{
     .blance-intro__text{
       opacity: 1;
-      transform: 0;
+      transform: translate(0,0);
     }
   }
   &__inner{
@@ -37,13 +37,13 @@
       line-height: calc(58 / 38);
       letter-spacing: .1em;
     }
-    &-2{
-      margin-top: 10px;
-      font-size: 13px;
-      line-height: calc(39 / 26);
-      letter-spacing: .06em;
-      transition-delay: .2s;
-    }
+    // &-2{
+    //   margin-top: 10px;
+    //   font-size: 13px;
+    //   line-height: calc(39 / 26);
+    //   letter-spacing: .06em;
+    //   transition-delay: .2s;
+    // }
     
   }
   @include pc{
@@ -55,19 +55,21 @@
       
       &-1{
         line-height: 1;
-        font-size: 19px;
+        // font-size: 19px;
+        font-size: min(pcf(38),19px);
         left: 54.5px;
         top: 50px;
         transform: translateX(0);
       }
-      &-2{
-        line-height: 1;
-        font-size: 15px;
-        right: 50px;
-        bottom: 30px;
-        transform: translateX(0);
-        margin-top: 0;
-      }
+      // &-2{
+      //   line-height: 1;
+      //   font-size: min(pcf(30),15px);
+      //   // font-size: 15px;
+      //   right: 50px;
+      //   bottom: 30px;
+      //   transform: translateX(0);
+      //   margin-top: 0;
+      // }
     }
   }
 }

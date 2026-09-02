@@ -17,23 +17,25 @@
 
     <ul class="series__list">
 
-      <% const footnotes = [
-        '*² セイロンニッケイ樹皮油、チョウジつぼみ油、ハナハッカ油（着香成分）',
-        '*⁵ ローズマリー葉油（着香成分）*⁶ ローズマリー葉水（着香成分）',
-        '*¹ ニオイテンジクアオイ水（着香成分）、セラミド類似体であるラウロイルグルタミン酸ジ（フィトステリル／オクチルドデシル）（整肌成分）のこと',
+      <!-- <% const footnotes = [
+        '*¹ セイロンニッケイ樹皮油、チョウジつぼみ油、ハナハッカ油（着香成分）',
+        '*² ローズマリー葉油（着香成分）*³ ローズマリー葉水（着香成分）',
+        '*⁴ ニオイテンジクアオイ水（着香成分）、セラミド類似体であるラウロイルグルタミン酸ジ（フィトステリル／オクチルドデシル）（整肌成分）のこと',
         '*⁵ 結晶セルロース（洗浄成分）*⁶ モロッコ溶岩クレイ（洗浄成分）*⁷ カンテン（増粘成分）'
-      ] %>
+      ] %> -->
 
       <li class="series__item series__item--1" data-footnote="<%= footnotes[0] %>">
         <p class="series__item__caption pc">バイオフィルムに着目した<br>クレンジングオイル</p>
         <div class="series__item__img-wrap">
-          <div class="series__item__img">
-            <img src="<%= IMAGE_PATH %>series_1.jpg" alt="">
-          </div>
-          <div class="series__item__overlay">
-            <p class="series__item__overlay__text">「科学による、洗浄テクノロジー」×「香りによる、本能的アプローチ」<br>スパイス精油*¹の力を宿す、クレンジングオイル。</p>
-          </div>
+          <a href="http://www.threecosmetics.com/onlineshop/g/gt1y1lj/">
+            <div class="series__item__img">
+              <img src="<%= IMAGE_PATH %>series_1.jpg" alt="">
+            </div>
+          </a>
         </div>
+      <!-- <div class="series__item__overlay">
+        <p class="series__item__overlay__text">「科学による、洗浄テクノロジー」×「香りによる、本能的アプローチ」<br>スパイス精油*¹の力を宿す、クレンジングオイル。</p>
+      </div> -->
         <p class="series__item__modal__text">「香りによる、本能的アプローチ」×「科学による、<br>洗浄テクノロジー」<br>スパイス精油*¹の力を宿す、クレンジングオイル。</p>
         <p class="series__item__caption sp">バイオフィルムに着目した<br>クレンジングオイル</p>
         <p class="series__item__name">THREE バランシング クリア<br>クレンジング オイル</p>
@@ -42,18 +44,20 @@
         <div class="series__item__link">
           <%- include('./_link-btn.ejs', { link: 'http://www.threecosmetics.com/onlineshop/g/gt1y1lj/', text: '商品詳細を見る', className: 'link-btn--gray link-btn--wide' }) %>
         </div>
-        <p class="series__item__pc-note pc"><%= footnotes[0] %></p>
+        <!-- <p class="series__item__pc-note pc"><%= footnotes[0] %></p> -->
       </li>
 
       <li class="series__item series__item--2" data-footnote="<%= footnotes[1] %>">
         <p class="series__item__caption pc">ポイントメイクを瞬時に<br>オフするリムーバー</p>
         <div class="series__item__img-wrap">
-          <div class="series__item__img">
-            <img src="<%= IMAGE_PATH %>series_2.jpg" alt="">
-          </div>
-          <div class="series__item__overlay">
-            <p class="series__item__overlay__text">ローズマリー精油*² × 芳香蒸留水*³が香る、2層式リムーバー。<br>繊細なパーツをトリートメントしながら、摩擦レスに、瞬時に、メイクオフ。</p>
-          </div>
+          <a href="https://www.threecosmetics.com/onlineshop/g/gt1y1ll/">
+            <div class="series__item__img">
+              <img src="<%= IMAGE_PATH %>series_2.jpg" alt="">
+              <!-- <div class="series__item__overlay">
+                <p class="series__item__overlay__text">ローズマリー精油*² × 芳香蒸留水*³が香る、2層式リムーバー。<br>繊細なパーツをトリートメントしながら、摩擦レスに、瞬時に、メイクオフ。</p>
+              </div> -->
+            </div>
+          </a>
         </div>
         <p class="series__item__modal__text">ローズマリー精油*² × 芳香蒸留水*³が香る、2層式リムーバー。繊細なパーツをトリートメントしながら、摩擦レスに、瞬時に、メイクオフ。</p>
         <p class="series__item__caption sp">ポイントメイクを瞬時に<br>オフするリムーバー</p>
@@ -64,20 +68,22 @@
         <div class="series__item__link">
           <%- include('./_link-btn.ejs', { link: 'https://www.threecosmetics.com/onlineshop/g/gt1y1ll/', text: '商品詳細を見る', className: 'link-btn--gray link-btn--wide' }) %>
         </div>
-        <p class="series__item__pc-note pc"><%= footnotes[1] %></p>
+        <!-- <p class="series__item__pc-note pc"><%= footnotes[1] %></p> -->
       </li>
 
       <li class="series__item series__item--3" data-footnote="<%= footnotes[2] %>">
         <p class="series__item__caption pc">濃密マイクロ泡の<br>洗顔料</p>
         <div class="series__item__img-wrap">
+          <a href="https://www.threecosmetics.com/onlineshop/g/gt1y1lq/">
           <div class="series__item__img">
             <img src="<%= IMAGE_PATH %>series_3.jpg" alt="">
           </div>
-          <div class="series__item__overlay">
+          <!-- <div class="series__item__overlay">
             <div class="series__item__overlay__text">
               オフしながら、セラミドゼラニウム水*⁴のうるおいヴェールで包み込む。<br>濃密マイクロ泡の洗顔料で、くすみ、毛穴奥の汚れをオフ。
             </div>
-          </div>
+          </div> -->
+        </a>
         </div>
         <p class="series__item__modal__text">オフしながら、セラミドゼラニウム水*⁴のうるおいヴェールで包み込む。濃密マイクロ泡の洗顔料で、くすみ、毛穴奥の汚れを一掃。</p>
         <p class="series__item__caption sp">濃密マイクロ泡の<br>洗顔料</p>
@@ -87,21 +93,23 @@
         <div class="series__item__link">
           <%- include('./_link-btn.ejs', { link: 'https://www.threecosmetics.com/onlineshop/g/gt1y1lq/', text: '商品詳細を見る', className: 'link-btn--gray link-btn--wide' }) %>
         </div>
-        <p class="series__item__pc-note pc"><%= footnotes[2] %></p>
+        <!-- <p class="series__item__pc-note pc"><%= footnotes[2] %></p> -->
         
       </li>
 
       <li class="series__item series__item--4" data-footnote="<%= footnotes[3] %>">
         <p class="series__item__caption pc">泡立て不要の<br>ジェリー洗顔料</p>
         <div class="series__item__img-wrap">
+          <a href="https://www.threecosmetics.com/onlineshop/g/gt1y1lu/">
           <div class="series__item__img">
             <img src="<%= IMAGE_PATH %>series_4.jpg" alt="">
           </div>
-          <div class="series__item__overlay">
+          <!-- <div class="series__item__overlay">
             <div class="series__item__overlay__text">
               スクラブ*⁵でかき出し、クレイ*⁶で吸着、寒天*⁷でからめとる。<br>泡立て不要のジェリー洗顔料で、ざらつき、ごわつき、毛穴汚れをオフ。
             </div>
-          </div>
+          </div> -->
+        </a>
         </div>
         <p class="series__item__modal__text">スクラブ*⁵でかき出し、クレイ*⁶で吸着、寒天*⁷でからめとる。泡立て不要のジェリー洗顔料で、ざらつき、ごわつき、毛穴汚れをオフ。</p>
         <p class="series__item__caption sp">泡立て不要の<br>ジェリー洗顔料</p>
@@ -111,7 +119,7 @@
         <div class="series__item__link">
           <%- include('./_link-btn.ejs', { link: 'https://www.threecosmetics.com/onlineshop/g/gt1y1lu/', text: '商品詳細を見る', className: 'link-btn--gray link-btn--wide' }) %>
         </div>
-        <p class="series__item__pc-note pc"><%= footnotes[3] %></p>
+        <!-- <p class="series__item__pc-note pc"><%= footnotes[3] %></p> -->
         
       </li>
 
